@@ -96,11 +96,26 @@ input,textarea{font:14px 'Vazirmatn',Tahoma,sans-serif;border:1px solid var(--bd
 .clk2{display:none}
 @media (max-width:700px){.irw2{display:flex!important;gap:10px;align-items:stretch;width:100%;flex:none}.irw2 .irw{flex:1 1 50%;min-width:0;width:auto!important;margin-bottom:0!important}.irw2 .irw img{width:100%!important;height:auto!important;object-fit:contain}.clk2{display:flex;flex:1 1 50%;align-items:center;justify-content:center}.clk2>div{width:100%}.lgb{flex:none!important;width:58%!important;min-width:0!important;margin:0 auto!important}.irw2.lgd~.lgb{display:none!important}}body.kiosk .side,body.kiosk #bb,body.kiosk #th,body.kiosk .tp{display:none!important}
 </style>
+<style>
+.sv-shell{max-width:980px;margin-inline:auto}.sv-toolbar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}.sv-toolbar select{width:100%;margin:0}.sv-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;border:1px solid var(--bd);padding:5px;border-radius:12px;background:var(--card);margin-bottom:14px}.sv-tabs button{min-height:40px;padding:5px 8px;border-color:transparent;font-size:13px;font-weight:600;white-space:normal}.sv-tabs button[aria-current="page"]{background:var(--pri);color:white}.sv-export{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sv-export button{flex:1;min-width:170px;min-height:40px;font-size:13px}.sv-backtop{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:10px}.sv-backtop button{min-height:36px}.sv-results{margin-bottom:14px}.sv-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}.sv-metric{border:1px solid var(--bd);border-radius:11px;padding:10px 12px;min-width:0}.sv-metric strong{display:block;color:var(--pri);font-size:clamp(20px,3vw,26px);font-weight:750;line-height:1.4}.sv-metric .mu{font-size:12px}.sv-chart{max-width:760px;margin:12px auto 0}.sv-chart-scroll{overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.sv-plot-wrap{min-width:500px;display:grid;grid-template-columns:1fr 30px;gap:8px;direction:rtl}.sv-chart-main{min-width:0}.sv-chart-values,.sv-gridplot,.sv-chart-labels{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:7px;align-items:end;text-align:center}.sv-chart-values{font-size:12px;font-weight:700;color:var(--tx);margin-bottom:6px;min-height:22px;align-items:center}.sv-gridplot{height:122px;background:repeating-linear-gradient(to top,var(--bd) 0,var(--bd) 1px,transparent 1px,transparent 50%);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);padding-inline:3px}.sv-chart-bar{height:100%;display:flex;justify-content:center;align-items:flex-end;min-width:0}.sv-chart-bar i{display:block;width:75%;max-width:32px;background:var(--pri);border-radius:5px 5px 0 0}.sv-chart-labels{font-size:11px;color:var(--mu);margin-top:5px;align-items:center}.sv-axis{display:flex;flex-direction:column;justify-content:space-between;height:122px;margin-top:28px;color:var(--mu);font-size:11px;direction:ltr;align-items:flex-start}.sv-chart-key{border-top:1px solid var(--bd);margin-top:8px;padding-top:8px;font-size:12px}.sv-chart-key summary{cursor:pointer;color:var(--mu)}.sv-key-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 16px;margin-top:10px}.sv-key-item{display:flex;gap:6px;align-items:baseline;line-height:1.55}.sv-key-item b{color:var(--pri);white-space:nowrap}.sv-response{border-top:1px solid var(--bd);padding:12px 0;overflow-wrap:anywhere}.sv-comment{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85;margin:5px 0 9px;padding:9px 11px;background:var(--bg);border-radius:8px}.sv-person{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center;padding:9px 0;border-bottom:1px solid var(--bd)}.sv-person button{min-height:34px;font-size:12px;padding:3px 12px}.sv-confirm{text-align:center;padding:28px 16px}.sv-confirm-mark{background:var(--okb);color:var(--okt);width:60px;height:60px;display:grid;place-items:center;border-radius:50%;font-size:32px;margin:0 auto 15px}.sv-locked{display:flex;justify-content:space-between;align-items:center;gap:10px;flex:1;min-width:0}.sv-locked span:first-child{overflow-wrap:anywhere}.sv-report-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}.sv-report-head select{width:auto;min-width:135px;margin:0}.sv-actions{display:flex;flex-wrap:wrap;gap:6px}.sv-actions button{min-height:36px;font-size:12px}.sv-qr-layout{display:grid;grid-template-columns:minmax(0,1fr) 205px;gap:18px;align-items:center}.sv-qr-box{background:white;border:1px solid var(--bd);border-radius:12px;padding:10px;width:100%;max-width:205px;margin:auto}.sv-qr-box svg{display:block;width:100%;height:auto}.sv-qr-copy{word-break:break-all;direction:ltr;text-align:left;background:var(--bg);border-radius:8px;padding:8px;font-size:12px;margin:8px 0}.sv-qr-actions{display:flex;gap:8px;flex-wrap:wrap}.sv-qr-actions button{flex:1;min-width:115px}.sv-comment-empty{padding:10px 0}.sv-row-note{font-size:12px;color:var(--mu);margin:8px 0;line-height:1.6}
+@media(max-width:600px){.sv-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.sv-toolbar{grid-template-columns:1fr}.sv-key-grid{grid-template-columns:1fr}.sv-metric{padding:8px 6px}.sv-metric .mu{font-size:11px}.sv-qr-layout{grid-template-columns:1fr}.sv-chart-scroll{margin-inline:-5px}.sv-chart{max-width:100%}.sv-metrics{gap:5px}.sv-report-head select{max-width:100%}}
+</style>
+<style>
+.sv-status-panel{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 15px;border:1px solid var(--bd);border-radius:12px;background:var(--card);margin-bottom:12px}.sv-status-text{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14px}.sv-status-dot{width:9px;height:9px;display:inline-block;background:#0d9488;border-radius:50%;flex:none;box-shadow:0 0 0 4px #0d948820}.sv-status-dot.closed{background:#d97706;box-shadow:0 0 0 4px #d9770622}.sv-status-dot.checking{background:var(--mu);box-shadow:none}.sv-close-btn{background:var(--nob);border:1px solid transparent;color:var(--not);font-weight:700;min-height:38px}.sv-reopen-btn{background:#087f72;color:#fff;border:0;min-height:38px}.sv-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:9px 0 14px}.sv-count{padding:12px;border:1px solid var(--bd);border-radius:12px;background:var(--card);min-width:0}.sv-count strong{display:block;font-size:clamp(23px,3vw,31px);line-height:1.55;font-weight:800}.sv-count.total{border-top:3px solid #2563eb}.sv-count.done{border-top:3px solid #0d9488}.sv-count.pending{border-top:3px solid #d97706}.sv-count .mu{font-size:12px}.sv-participation{display:flex;align-items:center;gap:12px;font-size:13px;margin:12px 0 18px}.sv-participation-track{height:9px;flex:1;background:var(--bd);border-radius:999px;overflow:hidden}.sv-participation-track i{height:100%;display:block;background:linear-gradient(90deg,#0d9488,#22c55e);border-radius:999px}.sv-ministats{display:flex;gap:16px;flex-wrap:wrap;align-items:center;padding-top:12px;border-top:1px solid var(--bd);font-size:13px}.sv-ministats strong{font-size:16px;color:var(--tx)}.sv-chart-legend{display:flex;gap:6px 15px;flex-wrap:wrap;justify-content:center;margin:10px 0;font-size:12px;color:var(--mu)}.sv-chart-legend span{display:inline-flex;align-items:center;gap:5px}.sv-chart-legend i{width:10px;height:10px;border-radius:3px;display:inline-block;background:var(--sv-color)}.sv-chart-bar i{background:var(--sv-color,var(--pri))}.sv-key-item b{color:var(--sv-color,var(--pri))}.sv-state-note{padding:16px;font-size:14px;line-height:1.8}.sv-locked-note{color:var(--mu);font-size:13px}.sv-person-button:disabled{opacity:.7;cursor:not-allowed}.sv-status-panel button:disabled{opacity:.55}
+@media(max-width:600px){.sv-counts{gap:6px}.sv-count{padding:9px 7px}.sv-count .mu{font-size:11px}.sv-status-panel{padding:11px}.sv-status-panel button{flex:1}.sv-participation{font-size:12px}}
+/* Dedicated, app-like respondent interface. Manager's existing theme/layout is preserved. */
+body.kiosk{background:var(--bg)}body.kiosk .app{display:block;min-height:100dvh}body.kiosk .main{width:100%;box-sizing:border-box;max-width:560px!important;margin-inline:auto!important;padding:14px 14px max(24px,env(safe-area-inset-bottom))!important;background:transparent!important}body.kiosk .bk,body.kiosk #ms,body.kiosk #th,body.kiosk .tp,body.kiosk #bb,body.kiosk .side{display:none!important}.ks-shell{--ks-primary:#087f72;--ks-teal:#0d9488;max-width:500px;margin:0 auto;width:100%;direction:rtl}.ks-brand{display:flex;align-items:center;gap:10px;padding:4px 3px 14px;font-size:12px;color:var(--mu);font-weight:600}.ks-brand-icon{width:39px;height:39px;border-radius:13px;background:linear-gradient(145deg,#12365a,#087f72);color:#fff;font-size:23px;display:grid;place-items:center;flex:none;box-shadow:0 5px 13px #0c466625}.ks-brand b{display:block;font-size:14px;font-weight:800;color:var(--tx)}.ks-hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#102a49 0%,#15516a 57%,#087f72 100%);color:#fff;border-radius:24px;padding:24px 21px 23px;box-shadow:0 12px 28px #112c4920;margin-bottom:15px}.ks-hero:before,.ks-hero:after{content:"";position:absolute;pointer-events:none;border:1px solid #ffffff22;border-radius:50%;width:180px;height:180px;left:-88px;top:-76px}.ks-hero:after{width:225px;height:225px;left:-111px;top:-99px}.ks-hero h1{font-size:clamp(22px,6.1vw,30px);line-height:1.5;margin:6px 0 8px;position:relative;z-index:1;overflow-wrap:anywhere}.ks-hero .ks-sub{color:#d5e9ef;font-size:14px;line-height:1.8;position:relative;z-index:1}.ks-eyebrow{font-size:12px;font-weight:700;color:#a8e8d9;letter-spacing:0}.ks-hero-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;position:relative;z-index:1}.ks-hero-meta span{font-size:12px;background:#ffffff1a;border:1px solid #ffffff2a;border-radius:999px;padding:5px 11px}.ks-card{background:var(--card);border:1px solid var(--bd);border-radius:22px;padding:18px;box-shadow:0 7px 22px #12263f08;margin:0 0 14px;box-sizing:border-box}.ks-card h2{font-size:19px;margin:0 0 5px;line-height:1.65}.ks-note{font-size:13px;color:var(--mu);line-height:1.9;margin:6px 0 12px}.ks-search{width:100%;height:49px;border:1px solid var(--bd);border-radius:13px;margin:12px 0 8px;background:var(--bg);font-size:15px}.ks-list{display:flex;flex-direction:column;gap:8px}.ks-user{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--bd);padding:11px 12px;min-height:63px;text-align:right;width:100%;border-radius:14px;background:var(--card);font-weight:600}.ks-user:active{background:var(--bg);transform:scale(.99)}.ks-user-name{display:flex;align-items:center;gap:10px;min-width:0}.ks-avatar{width:38px;height:38px;border-radius:12px;background:#0d94881a;color:var(--ks-primary);display:grid;place-items:center;font-size:18px;font-weight:800;flex:none}.ks-user-label{display:block;overflow-wrap:anywhere}.ks-arrow{font-size:22px;color:var(--ks-primary);flex:none}.ks-foot{font-size:12px;text-align:center;color:var(--mu);padding:4px 6px 12px;line-height:1.8}.ks-step-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;padding:0 3px}.ks-step-head h1{font-size:16px;line-height:1.55;margin:0;overflow-wrap:anywhere}.ks-step-head button{padding:7px 10px;min-height:38px;font-size:12px;border-radius:11px;flex:none}.ks-progress{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;margin-bottom:12px}.ks-progress-top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--mu);margin-bottom:8px}.ks-progress-top b{color:var(--tx);font-size:13px}.ks-progress-track{height:8px;background:var(--bd);border-radius:100px;overflow:hidden}.ks-progress-track i{display:block;height:100%;border-radius:100px;background:linear-gradient(90deg,#0d9488,#38bdf8);transition:width .18s ease}.ks-question{padding:22px 18px}.ks-category{font-size:12px;font-weight:700;display:inline-flex;align-items:center;gap:7px;margin-bottom:8px;color:var(--ks-primary)}.ks-category:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ks-teal)}.ks-question h2{font-size:clamp(20px,5.4vw,25px);line-height:1.75;min-height:86px;margin:0 0 18px}.ks-scoregrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;direction:ltr}.ks-scoregrid button{appearance:none;min-height:58px;min-width:0;padding:4px 0;font-size:21px;font-weight:800;border-radius:14px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);box-shadow:0 2px 0 #00000005;transition:background .12s,transform .12s}.ks-scoregrid button:focus-visible,.ks-user:focus-visible{outline:2px solid #0d9488;outline-offset:3px}.ks-scoregrid button:active{transform:scale(.95);background:#d5efe9;color:#075e54}.ks-scoregrid button.ks-picked{background:var(--ks-primary);color:white;border-color:transparent}.ks-scale{display:flex;direction:ltr;justify-content:space-between;gap:8px;font-size:11px;color:var(--mu);margin-top:9px}.ks-scale span{direction:rtl}.ks-step-controls{display:flex;gap:9px;justify-content:space-between;align-items:center;margin-top:18px}.ks-step-controls button{min-height:44px;padding:5px 14px;border-radius:13px}.ks-next,.ks-primary{background:var(--ks-primary);color:white;border:0;font-weight:750;border-radius:14px;min-height:49px;padding:10px 16px}.ks-primary{width:100%;font-size:16px}.ks-next:disabled,.ks-primary:disabled{opacity:.48;cursor:not-allowed}.ks-secondary{width:100%;border:1px solid var(--bd);font-weight:650;border-radius:14px;min-height:46px;background:var(--card)}.ks-comment label{font-size:14px;font-weight:700;display:block;margin-bottom:6px;line-height:1.8}.ks-comment textarea{border-radius:13px;min-height:100px;line-height:1.8;font-size:15px;background:var(--bg);margin-bottom:16px}.ks-review{border-top:1px solid var(--bd);padding:11px 0 4px;margin:4px 0 13px}.ks-review summary{font-size:13px;cursor:pointer;color:var(--ks-primary);font-weight:700}.ks-review-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin-top:10px}.ks-review-grid button{display:flex;flex-direction:column;align-items:center;min-height:52px;padding:5px 1px;border-radius:11px;font-size:12px}.ks-review-grid strong{font-size:17px}.ks-review-grid small{font-size:10px;color:var(--mu)}.ks-feedback{padding:11px 13px;border-radius:14px;background:var(--nob);color:var(--not);font-size:13px;line-height:1.85;margin-bottom:13px;overflow-wrap:anywhere}.ks-end{padding:30px 19px;text-align:center}.ks-endicon{width:76px;height:76px;border-radius:50%;background:#0d948817;color:var(--ks-primary);font-size:38px;font-weight:800;display:grid;place-items:center;margin:0 auto 17px}.ks-closed-icon{background:#d9770620;color:#d97706}.ks-end h2{font-size:23px;line-height:1.65;margin:0 0 8px}.ks-end p{font-size:14px;line-height:1.9;color:var(--mu);margin:7px 0 20px;overflow-wrap:anywhere}.ks-end .ks-secondary{margin-top:8px}.ks-endicon .ks-loading{margin:0}.ks-loading{margin:0 auto 14px;width:36px;height:36px;border:3px solid var(--bd);border-top-color:var(--ks-primary);border-radius:50%;animation:kspin .8s linear infinite}@keyframes kspin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.ks-loading,.ks-progress-track i,.ks-scoregrid button{animation:none;transition:none}}@media(max-width:360px){body.kiosk .main{padding:10px!important}.ks-card{padding:14px}.ks-scoregrid{gap:6px}.ks-scoregrid button{min-height:52px;font-size:18px}.ks-hero{padding:19px 16px}.ks-question h2{min-height:70px}}
+</style>
+<style>
+.tr-wrap .card,.tr-wrap select{margin-bottom:12px}.tr-bar{display:grid;grid-template-columns:1fr auto;gap:6px;font-size:13px;margin:17px 0}.tr-bar div{grid-column:1/-1;background:var(--bd);height:9px;border-radius:10px}.tr-bar i{display:block;height:100%;border-radius:10px}.spectrum{display:flex;gap:12px;align-items:center;font-size:12px;margin:14px 0;direction:ltr}.spectrum i{height:8px;flex:1;background:linear-gradient(90deg,#dc2626,#f97316,#eab308,#84bc26,#059669);border-radius:12px}
+body.kiosk{background:radial-gradient(ellipse at 10% 0%,#d1f6ed,transparent 55%),#edf2fb;color:#14294a;color-scheme:light;--card:white;--tx:#14294a;--mu:#506483;--bg:#f4f7fc;--bd:#dae4ef}
+body.kiosk #thb,body.kiosk #lockbtn{display:none!important}.ks-shell{--ks-primary:#1241ab;--ks-teal:#13b79c;box-sizing:border-box}.ks-shell *{box-sizing:border-box}.ks-shell .ks-hero,.tr-wrap .ks-hero{background:radial-gradient(circle at 5% 110%,#09baaf,transparent 50%),linear-gradient(130deg,#225ee2,#13296a);border-radius:26px;padding:26px 22px}.ks-hero:before{border:24px solid #ffffff0f}.ks-hero:after{border:10px solid #ffffff12}.ks-brand-icon{background:linear-gradient(135deg,#203c9e,#05a6a4);border-radius:50%}.ks-avatar{background:#e5f0ff;color:#1852ba;border-radius:50%}.ks-user{border:0;border-bottom:1px solid var(--bd);border-radius:0;padding:10px 0}.ks-shell .ks-card{border:0;box-shadow:0 12px 35px #0f326010}.ks-shell .ks-progress{background:linear-gradient(112deg,#183478,#2159cb);border:0;color:white;padding:18px;border-radius:20px}.ks-progress .ks-progress-top,.ks-progress .ks-progress-top b{color:#fff}.ks-progress .ks-progress-track{background:#ffffff35}.ks-progress .ks-progress-track i{background:#5ef0cf}.ks-question h2{min-height:0;font-size:21px;text-align:center;margin:15px 0 23px}.ks-question .ks-category{display:flex;justify-content:center}.ks-question .ks-scoregrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}.ks-scoregrid button,.sc button[data-a=a]{border-radius:14px;background:color-mix(in srgb,var(--v) 14%,var(--card));border:1px solid color-mix(in srgb,var(--v) 40%,transparent);border-bottom:5px solid var(--v);color:var(--tx);min-height:52px;font-weight:800}.ks-scoregrid button:last-child{grid-column:span 2}.ks-scoregrid button.ks-picked,.sc button.s[data-a=a]{outline:3px solid var(--v);background:#14294a;color:white}.ks-scoregrid button:active{transform:scale(.92)}.ks-shell .ks-primary{background:linear-gradient(120deg,#1241ab,#0b709e)}.ks-faces{display:flex;justify-content:space-between;font-size:23px;margin:6px 0;direction:ltr}.ks-shell textarea,.ks-shell input{font-size:16px}.sv-gridplot .sv-chart-bar i{min-height:3px}.ks-shell .ks-question{animation:appear .24s ease}@keyframes appear{from{opacity:.55;transform:translateY(7px)}}@media(prefers-reduced-motion:reduce){.ks-shell .ks-question{animation:none}}
+</style>
 </head><body>
 <div class="app"><nav class="side"><div class="sb"><div class="sbt"><b>واحد آموزش</b><small>ایستانوآوران نیرو</small></div><div class="ck" id="sideclk" data-m="s"></div></div><a class="nav" href="#dash" data-v="dash" title="داشبورد"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span class="t">داشبورد</span></a><a class="nav" href="#catalog" data-v="catalog" title="دوره‌های مورد نیاز"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span class="t">دوره‌های مورد نیاز</span></a><a class="nav" href="#ev" data-v="ev" title="ارزیابی اولیه"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM6 6H5a1 1 0 00-1 1v13a1 1 0 001 1h14a1 1 0 001-1V7a1 1 0 00-1-1h-1M8 13l2 2 4-4"/></svg><span class="t">ارزیابی اولیه</span></a><a class="nav" href="#courses" data-v="courses" title="دوره‌های آموزشی"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19a2 2 0 012-2h13"/></svg><span class="t">دوره‌های آموزشی</span></a><a class="nav" href="#att" data-v="att" title="حضور و غیاب"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg><span class="t">حضور و غیاب</span></a><a class="nav" href="#survey" data-v="survey" title="نظرسنجی کارکنان"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span class="t">نظرسنجی کارکنان</span></a><a class="nav" href="#iev" data-v="iev" title="نظرسنجی استاد"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6a1 1 0 011 1v2H8V4a1 1 0 011-1zM6 6h12v14H6zM9 12h6M9 16h4"/></svg><span class="t">نظرسنجی استاد</span></a><a class="nav" href="#exam" data-v="exam" title="آزمون"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6a1 1 0 011 1v1H8V5a1 1 0 011-1zM8 6H6a1 1 0 00-1 1v13a1 1 0 001 1h12a1 1 0 001-1V7a1 1 0 00-1-1h-2M9 14l2 2 4-4"/></svg><span class="t">آزمون</span></a><a class="nav" href="#people" data-v="people" title="شناسنامه آموزشی"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21a8 8 0 0116 0"/></svg><span class="t">شناسنامه آموزشی</span></a><a class="nav" href="#req" data-v="req" title="درخواست دوره"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="t">درخواست دوره</span></a><a class="nav" href="#staff" data-v="staff" title="مدیریت پرسنل"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11a3 3 0 100-6 3 3 0 000 6zM3 20a6 6 0 0112 0M17 8v6M14 11h6"/></svg><span class="t">مدیریت پرسنل</span></a><a class="nav" href="#gallery" data-v="gallery" title="گالری عکس"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 6"/></svg><span class="t">گالری عکس</span></a><a class="nav" href="#res" data-v="res" title="جزوه و فیلم"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg><span class="t">جزوه و فیلم</span></a><a class="nav" href="#lib" data-v="lib" title="کتابخانه"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h6a3 3 0 013 3v12a2 2 0 00-2-2H3zM21 5h-6a3 3 0 00-3 3v12a2 2 0 012-2h7z"/></svg><span class="t">کتابخانه</span></a><button class="nav" data-a="tp" style="border:0;background:transparent;text-align:start;min-height:0;font-weight:400" title="رنگ و ظاهر"><span>🎨</span><span class="t"> رنگ و ظاهر</span></button></nav><main class="main" id="m"></main></div><button id="thb" data-a="tp" aria-label="رنگ و ظاهر" title="رنگ و ظاهر"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 01-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 01-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 01-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 010-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 012.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 014 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 012.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 010 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg></button><div id="bb"></div><div id="ms"></div><div class="tp" id="tp" hidden><b style="font-size:14px">رنگ برنامه</b><div id="sw" style="display:flex;gap:10px;margin:12px 0 16px"></div><b style="font-size:14px">چیدمان</b><div class="ly" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:10px 0 16px"><button data-a="lay" data-v="classic" style="padding:0">کلاسیک</button><button data-a="lay" data-v="office" style="padding:0">اداری</button><button data-a="lay" data-v="modern" style="padding:0">مدرن</button><button data-a="lay" data-v="cards" style="padding:0">کارتی</button><button data-a="lay" data-v="tiles" style="padding:0">کاشی‌ای</button><button data-a="lay" data-v="path" style="padding:0">مسیر آموزش</button><button data-a="lay" data-v="minimal" style="padding:0">مینیمال</button><button data-a="lay" data-v="pro" style="padding:0">حرفه‌ای</button></div><b style="font-size:14px">حالت نمایش</b><div class="md" style="display:flex;gap:6px;margin-top:10px"><button data-a="mode" data-v="light" style="flex:1;padding:0">روشن</button><button data-a="mode" data-v="dark" style="flex:1;padding:0">تیره</button><button data-a="mode" data-v="auto" style="flex:1;padding:0">خودکار</button></div><div class="mu" style="margin-top:10px">فقط روی همین دستگاه ذخیره می‌شود.</div></div>
 <script>
 /* ===== تنظیمات گیت‌هاب: نام کاربری و نام repo ===== 
-   اگر null بماند یا فایل مستقیم از گوشی باز شود، «حالت محلی» (فقط همان دستگاه) فعال است. */
+   اگر تنظیمات null باشد، «حالت محلی» (فقط همان دستگاه) فعال است. */
 window.__plc=function(b){function pl(){var s=document.querySelector('.side'),h=!s||getComputedStyle(s).display==='none',t=h?(document.getElementById('ms')||document.body):s;if(b.parentNode!==t)t.appendChild(b)}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',pl);else pl();
  new MutationObserver(pl).observe(document.documentElement,{attributes:true,attributeFilter:['data-layout','data-mode']})};
@@ -155,9 +170,88 @@ window.GH_CONFIG = {owner:'mahdifallahazad7-bit', repo:'training', branch:'main'
   }
   const OB=t=>btoa(t).split('').reverse().join(''), UB=t=>atob(t.split('').reverse().join(''));
   const IB=()=>{const i=S._inbox;return i&&i.r&&i.t?{o:i.o||C.owner,r:i.r,t:UB(i.t)}:null};
-  async function inboxPut(col,id,v){const i=IB();if(!i)throw new Error('no-inbox');const r=await fetch('https://api.github.com/repos/'+i.o+'/'+i.r+'/contents/inbox/'+col+'/'+id+'.json',{method:'PUT',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+i.t,'Content-Type':'application/json'},body:JSON.stringify({message:'add',content:enc(JSON.stringify(v))})});if(!r.ok)throw new Error('inbox-fail:'+r.status)}
+  async function inboxPut(col,id,v){
+    const i=IB();if(!i)throw new Error('no-inbox');
+    const url='https://api.github.com/repos/'+i.o+'/'+i.r+'/contents/inbox/'+col+'/'+id+'.json',headers={Accept:'application/vnd.github+json',Authorization:'Bearer '+i.t,'Content-Type':'application/json'};
+    const r=await fT(url,{method:'PUT',headers,body:JSON.stringify({message:'add',content:enc(JSON.stringify(v))})},20000);
+    if(!r.ok){
+      // A stable survey ID makes repeat submissions from different phones conflict.
+      if(col==='surveys'&&(r.status===409||r.status===422)){
+        try{const x=await fT(url+'?t='+Date.now(),{headers});if(x.ok)throw new Error('survey-exists')}catch(e){if(e.message==='survey-exists')throw e}
+      }
+      throw new Error('inbox-fail:'+r.status)
+    }
+  }
+  const surveyStateLocal=course=>((S.surveyStates||{})[course])||{closed:false,changedAt:0};
+  const surveyStateUrl=(i,course)=>'https://api.github.com/repos/'+i.o+'/'+i.r+'/contents/survey-status/'+encodeURIComponent(course)+'.json';
+  const surveyStateHeaders=(i,raw=false)=>({Accept:raw?'application/vnd.github.raw+json':'application/vnd.github+json',Authorization:'Bearer '+i.t,'Content-Type':'application/json'});
+  async function getSurveyState(course){
+    if(!course)throw new Error('survey-state-unavailable');
+    const i=GH?IB():null;
+    if(!i){if(GH&&!admin)throw new Error('no-inbox');return {...surveyStateLocal(course)}}
+    let r;try{r=await fT(surveyStateUrl(i,course)+'?t='+Date.now(),{headers:surveyStateHeaders(i,true),cache:'no-store'},10000)}catch(e){throw new Error('survey-state-unavailable')}
+    if(r.status===404)return {...surveyStateLocal(course)};
+    if(!r.ok)throw new Error('survey-state-unavailable');
+    let v;try{v=await r.json()}catch(e){throw new Error('survey-state-unavailable')}
+    if(!v||v.course!==course||typeof v.closed!=='boolean')throw new Error('survey-state-unavailable');
+    return {closed:v.closed,changedAt:+v.changedAt||0};
+  }
+  async function setSurveyState(course,closed){
+    need();if(!course||!S.courses||!S.courses[course])throw new Error('survey-state-unavailable');
+    const value={course,closed:!!closed,changedAt:Date.now()},i=GH?IB():null;
+    if(i){
+      // Use the same repository/credentials as the QR inbox, with SHA checks for concurrent administrators.
+      const url=surveyStateUrl(i,course),headers=surveyStateHeaders(i);let ok=false;
+      for(let k=0;k<3;k++){
+        const m=await fT(url+'?t='+Date.now(),{headers,cache:'no-store'},10000),body={message:closed?'close survey':'reopen survey',content:enc(JSON.stringify(value))};
+        if(m.ok){body.sha=(await m.json()).sha;if(!body.sha)throw new Error('survey-state-unavailable')}
+        else if(m.status!==404)throw new Error('survey-state-unavailable');
+        const r=await fT(url,{method:'PUT',headers,body:JSON.stringify(body)},15000);
+        if(r.ok){ok=true;break}if(r.status!==409&&r.status!==422)throw new Error('survey-state-unavailable');
+        await new Promise(resolve=>setTimeout(resolve,300*(k+1)));
+      }
+      if(!ok)throw new Error('survey-state-unavailable');
+      (S.surveyStates=S.surveyStates||{})[course]=value;persist();fire('surveyStates');
+      return value;
+    }
+    while(saving)await new Promise(r=>setTimeout(r,80));
+    const states=S.surveyStates=S.surveyStates||{},old=states[course];states[course]=value;
+    try{if(!GH)localStorage.setItem('ea_local_db',JSON.stringify(S));else{persist();const target=ver;clearTimeout(st);await flush();if(saved<target)throw new Error('survey-state-unavailable')}}
+    catch(e){if(old===undefined)delete states[course];else states[course]=old;fire('surveyStates');throw e}
+    fire('surveyStates');return value;
+  }
+  async function requireOpenSurvey(course){
+    const state=await getSurveyState(course);
+    if(state.closed){const e=new Error('survey-closed');e.state=state;e.course=course;throw e}
+    return state;
+  }
+  async function saveSurveyMain(id,v,col='surveys'){
+    need();
+    // Wait for an earlier data.json write before making a confirmed survey change.
+    while(saving)await new Promise(r=>setTimeout(r,80));
+    const rows=S[col]=S[col]||{},old=rows[id];
+    rows[id]=JSON.parse(JSON.stringify(v));
+    try{
+      if(!GH)localStorage.setItem('ea_local_db',JSON.stringify(S));
+      else{persist();const target=ver;clearTimeout(st);await flush();if(saved<target)throw new Error('survey-save-failed')}
+    }catch(e){if(old===undefined)delete rows[id];else rows[id]=old;fire(col);throw e}
+    fire(col);return{id}
+  }
+  async function saveSurvey(id,v,editing){
+    if(editing){need();if(!S.surveys||!S.surveys[id])throw new Error('survey-missing');return saveSurveyMain(id,v)}
+    if(S.surveys&&S.surveys[id])throw new Error('survey-exists');
+    await requireOpenSurvey(v.course);
+    if(GH&&(!admin||IB())){
+      // The inbox is the durable acknowledgement for QR submissions.
+      await inboxPut('surveys',id,v);
+      (S.surveys=S.surveys||{})[id]=JSON.parse(JSON.stringify(v));
+      if(admin){(S._merged=S._merged||{})[id]=1;persist()}
+      fire('surveys');return{id}
+    }
+    return saveSurveyMain(id,v)
+  }
   async function mergeInbox(){const i=IB();if(!i||!admin)return 0;let n=0;S._merged=S._merged||{};
-    for(const col of ['surveys','requests']){let r;try{r=await fT('https://api.github.com/repos/'+i.o+'/'+i.r+'/contents/inbox/'+col+'?t='+Date.now(),{headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+i.t}})}catch(e){continue}
+    for(const col of ['surveys','requests','ievals']){let r;try{r=await fT('https://api.github.com/repos/'+i.o+'/'+i.r+'/contents/inbox/'+col+'?t='+Date.now(),{headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+i.t}})}catch(e){continue}
       if(!r.ok)continue;const L=await r.json();
       for(const f of L){const id=String(f.name).replace(/\.json$/,'');if(S._merged[id]||(S[col]&&S[col][id]))continue;
         try{const x=await fT(f.url,{headers:{Accept:'application/vnd.github.raw+json',Authorization:'Bearer '+i.t}});if(!x.ok)continue;const v=await x.json();(S[col]=S[col]||{})[id]=v;S._merged[id]=1;n++}catch(e){}}}
@@ -165,7 +259,23 @@ window.GH_CONFIG = {owner:'mahdifallahazad7-bit', repo:'training', branch:'main'
   const need=()=>{if(GH&&!admin)throw new Error('no-permission')};
   const part=p=>{const i=p.lastIndexOf('/');return[p.slice(0,i),p.slice(i+1)]};
   const db={
-    collection:p=>({onSnapshot(f){subs.push({p,f});setTimeout(()=>f(snap(p)),0)},async add(v){if(GH&&!admin&&(p==='surveys'||p==='requests')){const id=rid();await inboxPut(p,id,v);(S[p]=S[p]||{})[id]=JSON.parse(JSON.stringify(v));fire(p);return {id}}need();const id2=rid();(S[p]=S[p]||{})[id2]=JSON.parse(JSON.stringify(v));fire(p);persist();return {id:id2}}}),
+    async inviteTeacher(info){need();if(!GH||!IB())throw Error('no-inbox');const id=rid();await inboxPut('invitations',id,info);return id},
+    async readTeacher(id){
+      const i=IB();if(!i||!/^\w{20}$/.test(id))throw Error('invalid');
+      const path='https://api.github.com/repos/'+i.o+'/'+i.r+'/contents/inbox/';
+      const r=await fT(path+'invitations/'+id+'.json?t='+Date.now(),{headers:surveyStateHeaders(i,true),cache:'no-store'});
+      if(!r.ok)throw Error('invalid');const d=await r.json();if(!d.course||!Array.isArray(d.scores))throw Error('invalid');return d
+    },
+    async saveTeacher(link,edit,v){
+      if(link){const info=await db.readTeacher(link);if(info.course!==v.course)throw Error('invalid');
+        try{await inboxPut('ievals','teacher_'+link,v)}catch(e){if(e.message==='inbox-fail:422')throw Error('used-invite');throw e}
+        return
+      }
+      need();if(edit&&!S.ievals?.[edit])throw Error('survey-missing');
+      return saveSurveyMain(edit||rid(),v,'ievals')
+    },
+    saveSurvey,getSurveyState,setSurveyState,
+    collection:p=>({onSnapshot(f){subs.push({p,f});setTimeout(()=>f(snap(p)),0)},async add(v){if(p==='surveys')await requireOpenSurvey(v.course);if(GH&&!admin&&(p==='surveys'||p==='requests')){const id=rid();await inboxPut(p,id,v);(S[p]=S[p]||{})[id]=JSON.parse(JSON.stringify(v));fire(p);return {id}}need();const id2=rid();(S[p]=S[p]||{})[id2]=JSON.parse(JSON.stringify(v));fire(p);persist();return {id:id2}}}),
     doc:p=>{const[c,id]=part(p);return{async set(v){need();(S[c]=S[c]||{})[id]=JSON.parse(JSON.stringify(v));fire(c);persist()},async delete(){need();if(S[c])delete S[c][id];fire(c);persist()}}}
   };
   window.blobUrl=id=>{
@@ -2565,13 +2675,13 @@ var qrcode = function() {
 </script>
 
 <script>
-const KP=new URLSearchParams(location.search).get('sv'),KIOSK=!!KP;if(KIOSK)document.body.classList.add('kiosk');
+const TP=new URLSearchParams(location.search).get('teacher'),KP=new URLSearchParams(location.search).get('sv'),KIOSK=!!KP&&!TP;if(KIOSK||TP)document.body.classList.add('kiosk');
 const Q=['تسلط و قدرت بیان استاد','جلب مشارکت و همکاری فراگیران','نظم و ترتیب و ارائه گام‌به‌گام مطلب','به‌روز بودن دانش و اطلاعات استاد','قدرت و توانایی پاسخ‌گویی به پرسش‌ها','کاربردی بودن مطالب و جمع‌بندی','تأثیر دوره بر دانش، نگرش و مهارت شما','تناسب حجم مطالب با موضوع دوره','تناسب مطالب با نیازهای فعلی شما','کیفیت محل، فضا و امکانات آموزشی','نحوه مدیریت و هماهنگی برگزارکنندگان','زمان برگزاری (روز و ساعت دوره)','ارزیابی کلی شما از دوره'];
 const D0=['۱۴۰۵/۰۷/۱۶','۱۴۰۵/۰۷/۲۳'];
 const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]).replace('.','٫');
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let reqs={},gc='',rc='',photos=[],pv='',cat=[],cu='',db=null,admin=false,courses={},people=[],lib=[],att={},sv=[],cid='',sg='',ss='1',sgrp='',marks=null,ans=Array(13).fill(0),done=false,msg='',msgI='',qd={n:'',u:'',t:'',d:''},pend='',stU='',ivC='',ivF='',ivA=Array(12).fill(0),ievs={},siteC=(()=>{try{return JSON.parse(localStorage.getItem('ea_site')||'{}')}catch(e){return{}}})();
-const V=['dash','catalog','ev','courses','att','survey','iev','exam','people','req','staff','gallery','res','lib','imgs'],view=()=>KIOSK?'survey':V.includes(location.hash.slice(1))?location.hash.slice(1):'dash';
+let reqs={},gc='',rc='',photos=[],pv='',cat=[],cu='',db=null,admin=false,courses={},people=[],lib=[],att={},sv=[],cid='',sg='',ss='1',sgrp='',marks=null,ans=Array(13).fill(null),done=false,msg='',msgI='',qd={n:'',u:'',t:'',d:''},pend='',stU='',ivC='',ivF='',ivA=Array(12).fill(0),ievs={},siteC=(()=>{try{return JSON.parse(localStorage.getItem('ea_site')||'{}')}catch(e){return{}}})();
+const V=['dash','catalog','ev','courses','att','survey','iev','exam','people','req','staff','gallery','res','lib','imgs'],view=()=>TP?'iev':KIOSK?'survey':V.includes(location.hash.slice(1))?location.hash.slice(1):'dash';
 const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:0,cl=()=>Object.keys(courses),C=()=>courses[cid]||null;
 const sgs=c=>c.sgroups||Object.fromEntries(Object.entries(c.groups||{}).map(([k,g])=>[k,g.name])),sess=c=>c.sessions&&c.sessions.length?c.sessions:D0;
 function ensure(){if(!courses[cid])cid=courses.plc?'plc':(cl()[0]||'');const c=C();if(c){const g=Object.keys(c.groups||{});if(!g.includes(sg))sg=g[0]||'';const k=cat.map(x=>x.id);if(!k.includes(sgrp))sgrp=k[0]||''}}
@@ -2642,13 +2752,67 @@ async function setReq(id,st){try{await db.doc('requests/'+id).set({...reqs[id],s
 function jd(t){try{return new Intl.DateTimeFormat('fa-IR-u-ca-persian',{timeZone:'Asia/Tehran',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(t))}catch(e){return ''}}
 const IEQ=['میزان مشارکت کارآموزان در بحث‌ها و فعالیت‌ها','رعایت انضباط و قوانین کلاس','روحیه همکاری و کار تیمی','توانایی درک مفاهیم ارائه‌شده و حل مسئله','توانایی استفاده از تجهیزات و دستگاه‌ها','مسئولیت‌پذیری، انگیزه و علاقه به یادگیری','خلاقیت و ابتکار کارآموزان','میزان حضور و نظم کارآموزان در کلاس','میزان دانش اولیه کارآموزان در مورد مطالب دوره','میزان پیشرفت کارآموزان در طی دوره','همکاری واحد آموزش با مربی','ارزیابی کلی شما از دوره آموزشی'];
 const IET=['نقاط قوت کارآموزان از دیدگاه شما چه مواردی می‌باشد؟','نقاط نیازمند بهبود کارآموزان از نظر شما چه مواردی می‌باشد؟','پیشنهادات جنابعالی برای بهبود دوره‌های آتی چیست؟'];
-function ievV(){if(!cl().includes(ivC))ivC=cl().includes('plc')?'plc':(cl()[0]||'');
-const c=courses[ivC]||{},L=Object.entries(ievs).map(([id,x])=>({...x,id})).sort((x,y)=>(y.at||0)-(x.at||0)).filter(x=>!ivF||x.course===ivF),n=ivA.filter(Boolean).length,codes=cCodes(c).filter(Boolean).join('، ')||'—';
-const form=admin?(cl().length?`<div class="card"><b>ثبت فرم ارزیابی دوره توسط استاد</b><div class="mu" style="margin:4px 0 12px">فرم FR-TR 08/00 · تکمیل توسط مدیر</div><select id="iv_c" data-a="ivc" style="width:100%;margin-bottom:10px">${cl().map(k=>`<option value="${esc(k)}"${k===ivC?' selected':''}>${esc(courses[k].title)}</option>`).join('')}</select><div class="mu" style="margin-bottom:8px">کد دوره: ${esc(codes)}</div><input id="iv_m" placeholder="نام مربی" value="${esc(c.instructor||'')}"><select id="iv_o" style="width:100%;margin-bottom:10px"><option>داخل سازمان</option><option>خارج سازمان</option></select>${unitSel('id="iv_u"','')}<input id="iv_d" placeholder="تاریخ" value="${esc(jd(Date.now()))}"></div>
-${IEQ.map((q,i)=>`<div class="card" style="margin-top:12px"><b style="font-size:14px">${fa(i+1)}. ${q}</b><div class="sc">${[1,2,3,4,5,6,7,8,9,10].map(v=>`<button class="${ivA[i]===v?'s':''}" data-a="ia" data-i="${i}" data-v="${v}">${fa(v)}</button>`).join('')}</div></div>`).join('')}
-${IET.map((q,i)=>`<div class="card" style="margin-top:12px"><b style="font-size:14px">${fa(13+i)}. ${q}</b><textarea id="iv_${13+i}" style="margin-top:10px"></textarea></div>`).join('')}<button class="acc" style="width:100%;min-height:48px;margin-top:12px" data-a="ievs" ${n<12?'disabled':''}>ثبت ارزیابی استاد (${fa(n)} از ۱۲)</button>`:'<div class="card mu">ابتدا یک دوره ثبت کنید.</div>'):'';
-const row=x=>{const av=avg(x.scores||[]);return `<details class="p" data-n="iev${esc(x.id)}" style="display:block"${opn.has('iev'+x.id)?' open':''}><summary style="cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:center"><span><b>${esc(x.ctitle||'')}</b><div class="mu">${esc(x.instructor||'')} · ${esc((cat.find(u=>u.id===x.unit)||{}).name||'')} · ${esc(x.date||'')} · میانگین ${fa(av.toFixed(1))}</div></span></summary><div style="margin-top:8px">${IEQ.map((q,i)=>`<div style="display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--bd);font-size:13px"><span>${fa(i+1)}. ${q}</span><b>${fa((x.scores||[])[i]||'—')}</b></div>`).join('')}${IET.map((q,i)=>[q,[x.strengths,x.needs,x.suggest][i]]).filter(t=>t[1]).map(t=>`<div style="padding:8px 0;border-top:1px solid var(--bd)"><div class="mu">${t[0]}</div><div style="font-size:14px">${esc(t[1])}</div></div>`).join('')}<button data-a="xiev1" data-id="${esc(x.id)}" style="margin-top:8px">خروجی اکسل این ارزیابی</button> ${admin?delb('ievals',x.id):''}</div></details>`};
-return head('نظرسنجی استاد','ارزیابی دوره آموزشی توسط استاد')+`<div class="row" style="margin-bottom:12px;align-items:center"><select data-a="ivf" style="flex:1;min-width:200px"><option value="">همه دوره‌ها</option>${[...new Set(Object.values(ievs).map(x=>x.course))].filter(k=>courses[k]).map(k=>`<option value="${esc(k)}"${k===ivF?' selected':''}>${esc(courses[k].title)}</option>`).join('')}</select><button data-a="xiev">${ivF?'خروجی اکسل این دوره':'خروجی اکسل همه ارزیابی‌ها'}</button></div>`+form+`<div class="card" style="margin-top:14px"><b>ارزیابی‌های ثبت‌شده</b> <span class="mu">· ${fa(L.length)} مورد</span>${L.map(row).join('')||'<div class="mu" style="margin-top:10px">هنوز ارزیابی ثبت نشده است.</div>'}</div><div class="mu" style="margin-top:8px">${esc(msg)}</div>`}
+let teacherTab='link',teacherDraft=null,teacherStep=0,teacherDone=false,teacherBusy=false,teacherTasks={},teacherLinks={},teacherEdited='',teacherReturn='report';
+const teacherRows=()=>Object.entries(ievs).filter(([,v])=>v.course===ivC).map(([id,v])=>({...v,id})).sort((a,b)=>b.at-a.at);
+function teacherData(id){
+ const c=courses[id],units=[...courseUnits(c)];
+ return {course:id,ctitle:c.title,code:cCodes(c).join('، '),instructor:c.instructor||'',org:c.org==='out'?'خارج سازمان':c.org==='in'?'داخل سازمان':'',unit:units.length===1?units[0]:'',units,date:jd(Date.now()),scores:Array(12).fill(null),strengths:'',needs:'',suggest:''}
+}
+const tFields=['strengths','needs','suggest'];
+const tMessage=()=>msg?'<div role="status" class="ks-feedback">'+esc(msg)+'</div>':'';
+function teacherSurvey(){
+ const d=teacherDraft;
+ if(teacherDone)return ksWrap('<div class="ks-card ks-end"><div class="ks-endicon">✓</div><h2>ارزیابی استاد ثبت شد</h2><p>از زمانی که برای بهبود این دوره گذاشتید سپاسگزاریم.</p></div>');
+ if(!d)return ksNotice('فرم استاد',msg||'در حال دریافت اطلاعات دوره…',msg?'info':'loading');
+ const i=teacherStep,done=d.scores.filter(Number.isInteger).length;
+ const back=TP?'':'<button data-a="tcancel">بازگشت</button>';
+ const title=`<div class="ks-step-head"><h1>${esc(d.ctitle)}</h1>${back}</div>${tMessage()}`;
+ if(i<0)return ksWrap(title+`<div class="ks-hero"><div class="ks-eyebrow">ارزیابی دوره توسط استاد</div><h1>${esc(d.instructor||'مدرس دوره')}</h1><div class="ks-sub">${esc(d.code)} · ${esc(d.org)}</div></div><div class="ks-card"><label>نام استاد<input data-tfield="instructor" value="${esc(d.instructor)}"></label><label>تاریخ ارزیابی<input data-tfield="date" value="${esc(d.date)}"></label><label>واحد<select style="width:100%;margin-bottom:14px" data-tfield="unit"><option value="">کل دوره</option>${cat.map(u=>`<option value="${esc(u.id)}" ${d.unit===u.id?'selected':''}>${esc(u.name)}</option>`).join('')}</select></label><button class="ks-primary" data-a="tstart">شروع ارزیابی ۱۲ سؤالی</button></div>`);
+ const progress=stepBand(i,done,12);
+ if(i<12)return ksWrap(title+progress+scorePanel(i,IEQ[i],d.scores[i],'trate','tprev','tnext','دیدگاه استاد'));
+ return ksWrap(title+progress+`<div class="ks-card ks-comment"><h2>بازخورد استاد</h2>${tFields.map((f,k)=>`<label>${IET[k]}<textarea data-tfield="${f}" placeholder="اختیاری">${esc(d[f])}</textarea></label>`).join('')}<details class="ks-review"><summary>مرور و اصلاح امتیازها</summary><div class="ks-review-grid">${d.scores.map((v,k)=>`<button data-a="tjump" data-i="${k}"><small>سؤال ${fa(k+1)}</small>${fa(v??'—')}</button>`).join('')}</div></details><button class="ks-primary" data-a="tsave" ${teacherBusy||done!==12?'disabled':''}>ثبت نهایی ارزیابی</button><button class="ks-secondary" data-a="tprev">سؤال قبلی</button></div>`)
+}
+function tChart(L){
+ const emp=rowsForSurvey({course:ivC,key:'c:'+ivC}),values=(rows,i)=>rows.map(r=>surveyNumber(r,i)).filter(x=>x!=null);
+ const bar=(label,a)=>`<div class="tr-bar"><span>${esc(label)}</span><strong>${svAverage(a)}</strong><div><i style="width:${a.length?avg(a)*10:0}%;background:${tone(a.length?avg(a):0)}"></i></div></div>`;
+ return `<section class="card"><h3>ارزیابی کلی همین دوره</h3>${bar('استاد · '+fa(L.length)+' فرم',values(L,11))}${bar('کارکنان · '+fa(emp.length)+' فرم',values(emp,12))}<p class="mu">این مقایسه فقط بر اساس سؤال ارزیابی کلی در دو فرم است.</p><h3>میانگین ۱۲ معیار استاد</h3>${scaleKey()}${IEQ.map((q,i)=>bar(q,values(L,i))).join('')}</section>${L.map(r=>`<div class="card"><div class="sv-report-head"><b>${esc(r.instructor)} · ${esc(r.date)}</b><div><button data-a="tedit" data-id="${esc(r.id)}">ویرایش</button> <button data-a="xiev1" data-id="${esc(r.id)}">اکسل فرم</button> ${delb('ievals',r.id)}</div></div>${tFields.map((f,i)=>r[f]?`<p class="mu">${IET[i]}</p><div class="sv-comment">${esc(r[f])}</div>`:'').join('')}<details><summary>جزئیات امتیازها</summary>${IEQ.map((q,i)=>bar(q,values([r],i))).join('')}</details></div>`).join('')}`
+}
+function ievV(){
+ if(TP)return teacherSurvey();
+ if(!admin)return head('نظرسنجی استاد','برای مدیریت ارزیابی‌ها وارد حساب مدیر شوید. استاد می‌تواند از لینک اختصاصی دوره استفاده کند.');
+ if(!cl().length)return head('نظرسنجی استاد','ابتدا دوره را ثبت کنید.');
+ if(!courses[ivC])ivC=cl().find(held)||cl()[0];ivF=ivC;
+ if(teacherDraft)return teacherSurvey();
+ const c=courses[ivC],L=teacherRows(),link=teacherLinks[ivC],tasks=Object.entries(teacherTasks).filter(([,t])=>t.course===ivC);
+ let content='';
+ if(teacherTab==='link'){
+ let qr='';if(link){const q=qrcode(0,'M');q.addData(link);q.make();qr=q.createSvgTag({cellSize:4,margin:16,scalable:true})}
+ content=`<div class="card"><div class="sv-qr-layout"><div><h3>فرم اختصاصی استاد</h3><p class="mu">هر لینک یک پاسخ می‌پذیرد. آن را فقط به استاد همین دوره بدهید.</p><button class="pri" data-a="tinvite">ساخت لینک و بارکد</button> <button data-a="tmanual">ثبت دستی</button>${link?`<input dir="ltr" readonly value="${esc(link)}" style="margin-top:12px"><button data-a="tcopy">کپی لینک</button> <a href="${esc(link)}" target="_blank" rel="noopener">مشاهده فرم</a>`:''}</div>${qr?'<div class="sv-qr-box">'+qr+'</div>':''}</div></div>`
+ }else if(teacherTab==='report')content=tChart(L);
+ else content=`<div class="card"><h3>اقدامات اصلاحی این دوره</h3>${L.map(r=>[r.needs,r.suggest].filter(Boolean).map(t=>'<div class="sv-comment">'+esc(t)+'</div>').join('')).join('')}<input id="taskText" placeholder="شرح اقدام"><input id="taskOwner" placeholder="مسئول پیگیری"><input id="taskDate" placeholder="مهلت شمسی"><button class="pri" data-a="tadd">افزودن اقدام</button>${tasks.map(([id,t])=>`<div class="sv-person"><div><b>${esc(t.text)}</b><div class="mu">${esc(t.owner)} · ${esc(t.date)}</div></div><select data-a="tstatus" data-id="${esc(id)}">${['برنامه‌ریزی','در حال انجام','انجام شد'].map((v,i)=>`<option value="${i}" ${i===t.status?'selected':''}>${v}</option>`).join('')}</select></div>`).join('')}</div>`;
+ return `<div class="sv-shell tr-wrap"><div class="ks-hero"><div class="ks-eyebrow">واحد آموزش / ارزیابی استاد</div><h1>${esc(c.title)}</h1><div class="ks-sub">${esc(c.instructor)} · ${fa(L.length)} ارزیابی ثبت‌شده</div></div><select data-a="ivc" style="width:100%">${cl().map(k=>`<option value="${esc(k)}" ${k===ivC?'selected':''}>${esc(courses[k].title)}</option>`).join('')}</select><div class="sv-tabs" style="grid-template-columns:repeat(3,1fr)">${[['link','ارسال فرم'],['report','نتایج و مقایسه'],['tasks','اقدامات اصلاحی']].map(([k,t])=>`<button data-a="ttab" data-v="${k}" ${teacherTab===k?'aria-current="page"':''}>${t}</button>`).join('')}</div><div class="sv-export"><button data-a="trefresh">دریافت ارزیابی‌ها</button><button data-a="xiev">اکسل قالب شرکت برای این دوره</button></div>${tMessage()}${content}</div>`
+}
+async function teacherClick(a,b){
+ if(!['tinvite','tcopy','tmanual','tedit','tstart','trate','tnext','tprev','tjump','tsave','tcancel','ttab','trefresh','tadd'].includes(a))return false;
+ if(teacherBusy||(!admin&&!TP)||TP&&!['tstart','trate','tnext','tprev','tjump','tsave'].includes(a))return true;
+ const d=teacherDraft,k=ivC;
+ if(a==='ttab')teacherTab=b.dataset.v;
+ if(a==='trefresh'){const before=teacherRows().length;await __inbox.merge();msg=fa(Math.max(0,teacherRows().length-before))+' ارزیابی جدید برای این دوره دریافت شد.'}
+ if(a==='tinvite'){teacherBusy=true;b.disabled=true;try{const id=await db.inviteTeacher(teacherData(k));teacherLinks[k]=surveyBase()+'?teacher='+id+'&rev=4'}finally{teacherBusy=false}}
+ if(a==='tcopy'){try{await navigator.clipboard.writeText(teacherLinks[k]);msg='لینک کپی شد.'}catch{msg='لینک را از کادر بالا کپی کنید.'}}
+ if(a==='tmanual'||a==='tedit'){teacherEdited=a==='tedit'?b.dataset.id:'';teacherDraft=teacherEdited?structuredClone(ievs[teacherEdited]):teacherData(k);teacherStep=-1}
+ if(a==='tcancel'){teacherDraft=null;teacherEdited=''}
+ if(a==='tstart'){if(!String(d.instructor||'').trim())msg='نام استاد را وارد کنید.';else teacherStep=0}
+ if(a==='trate'&&+b.dataset.i===teacherStep){d.scores[teacherStep]=+b.dataset.v;teacherStep++}
+ if(a==='tnext'&&Number.isInteger(d.scores[teacherStep]))teacherStep++;
+ if(a==='tprev')teacherStep=Math.max(-1,teacherStep-1);
+ if(a==='tjump')teacherStep=+b.dataset.i;
+ if(a==='tsave'&&d&&d.scores.length===12&&d.scores.every(validScore)){
+ teacherBusy=true;b.disabled=true;try{const rec={...d,at:d.at||Date.now()};await db.saveTeacher(TP,teacherEdited,rec);teacherDone=!!TP;teacherDraft=null;teacherEdited='';teacherTab='report';msg='ارزیابی ثبت شد.'}finally{teacherBusy=false}
+ }
+ if(a==='tadd'){if(!val('taskText'))msg='شرح اقدام لازم است.';else{await db.collection('teacherTasks').add({course:k,text:val('taskText'),owner:val('taskOwner'),date:val('taskDate'),status:0});for(const id of ['taskText','taskOwner','taskDate'])document.getElementById(id).value=''}}
+ window.scrollTo(0,0);return true
+}
 const ievForm=(x,i)=>['ارزیابی '+(i+1)+(x.date?' - '+x.date:''),['فرم ارزیابی دوره آموزشی توسط استاد (FR-TR 08/00)',''],[['تاریخ',x.date||''],['نام دوره',x.ctitle||''],['کد دوره',x.code||''],['نام مربی',x.instructor||''],['داخل/خارج سازمان',x.org||''],['واحد',(cat.find(u=>u.id===x.unit)||{}).name||''],['',''],['شرح','امتیاز'],...IEQ.map((q,k)=>[(k+1)+'. '+q,(x.scores||[])[k]||'']),['میانگین',+avg(x.scores||[]).toFixed(2)],['',''],...IET.map((q,k)=>[q,[x.strengths,x.needs,x.suggest][k]||''])]];
 const ievSum=L=>['ارزیابی‌ها',['شماره','تاریخ','نام دوره','کد دوره','نام مربی','داخل/خارج','واحد',...IEQ.map((q,i)=>'مورد '+(i+1)),'میانگین',...IET],[...L.map((x,i)=>[i+1,x.date||'',x.ctitle||'',x.code||'',x.instructor||'',x.org||'',(cat.find(u=>u.id===x.unit)||{}).name||'',...(x.scores||[]),+avg(x.scores||[]).toFixed(2),x.strengths||'',x.needs||'',x.suggest||'']),['میانگین هر مورد','','','','','','',...IEQ.map((q,k)=>+avg(L.map(x=>(x.scores||[])[k]).filter(Boolean)).toFixed(2)),+avg(L.flatMap(x=>x.scores||[])).toFixed(2)]]];
 const SLOTS=[['iran','نقشه و ساعت (بالای داشبورد)'],['banner','بنر کنار نقشه (بالای داشبورد)'],['gif','تصویر بالای گالری عکس'],['lib','تصویر صفحه کتابخانه'],['att','تصویر بالا چپ صفحه حضور و غیاب'],['idc','تصویر بالا چپ صفحه شناسنامه آموزشی'],['cat','تصویر بالا چپ صفحه دوره‌های مورد نیاز']];
@@ -2710,29 +2874,159 @@ return head('دوره‌های آموزشی','فهرست دوره‌ها و ثب
 function attv(){ensure();const c=C();if(!c)return head('حضور و غیاب')+'<div class="mu">ابتدا یک دوره ثبت کنید.</div>';const g=c.groups[sg],id=cid+'_'+sg+'_'+ss;
 if(!marks||marks.id!==id)marks={id,v:(att[id]?att[id].marks:g.members.map(()=>1)).slice()};const pr=marks.v.filter((x,i)=>x&&!hid(g,g.members[i],sg)).length,vt=g.members.filter(n=>!hid(g,n,sg)).length;
 return headI('حضور و غیاب',esc(c.title),'att')+csel()+`<button data-a="xat" style="margin-bottom:12px">خروجی اکسل این دوره</button>`+`<div class="row" style="margin-bottom:14px"><select data-a="g">${Object.keys(c.groups).map(k=>`<option value="${k}"${k===sg?' selected':''}>${esc(c.groups[k].name)}</option>`).join('')}</select><select data-a="s">${sess(c).map((d,i)=>`<option value="${i+1}"${String(i+1)===ss?' selected':''}>جلسه ${fa(i+1)} · ${esc(d)}</option>`).join('')}</select></div><div class="card"><div class="mu">حاضر ${fa(pr)} · غایب ${fa(vt-pr)} · کل ${fa(vt)}</div>${g.members.map((n,i)=>hid(g,n,sg)?'':`<div class="p"><span>${fa(vc(g,i,sg))}. ${esc(n)}</span><div style="display:flex;gap:6px"><button class="chip ${marks.v[i]?'ok':'no'}" data-a="t" data-i="${i}" ${admin?'':'disabled'}>${marks.v[i]?'حاضر':'غایب'}</button>${admin?`<button data-a="mdel" data-i="${i}" style="min-height:44px;padding:0 12px;color:var(--not)">${pend==='mdel'+cid+sg+i?'تأیید حذف':'حذف'}</button>`:''}</div></div>`).join('')}</div>${admin?'<button class="pri" style="margin-top:14px;width:100%" data-a="save">ذخیره حضور و غیاب</button>':'<div class="mu" style="margin-top:12px">فقط مدیر می‌تواند حضور و غیاب را ثبت کند.</div>'}<div class="mu" style="margin-top:8px">${esc(msg)}</div>`}
-let scs=KP||'',spn='',qsel='',qsv='';
-const cdet=()=>{const k=scs||('c:'+cid);if(k[0]==='k'){const code=k.slice(2),it=cat.flatMap(u=>u.items).find(x=>x.c===code);return{course:'',ccode:code,title:it?it.t:code,key:k}}const id=k.slice(2),c=courses[id];return{course:c?id:'',ccode:'',title:c?c.title:'',key:k}};
-const didSv=(o,cd)=>sv.some(s=>s.person&&same(s.person,o.n)&&(cd.course?s.course===cd.course:(cd.ccode&&s.ccode===cd.ccode)));
-const crewOf=cd=>{const R=roster().filter(o=>o.u===sgrp&&!o.left);if(cd.course&&courses[cd.course]){const t=courses[cd.course].title,L=roster().filter(o=>!o.left&&o.cs.has(t));if(L.length)return L}return R};
-const parseSc=t=>{t=String(t||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();if(/^\d+$/.test(t)&&t.length===13)return t.split('').map(x=>x==='0'?10:+x);return t.split(/[\s,،.\-\/]+/).filter(Boolean).map(x=>x==='0'?10:Number(x))};
-function sur(){ensure();const u=cat.find(x=>x.id===sgrp)||cat[0]||{items:[]},hc=cl().filter(held),hi=(u.items||[]).filter(i=>doneI(i,u.id)&&!hc.some(k=>{const c=courses[k];return nn(c.title)===nn(i.t)||cCodes(c).some(x=>x&&nk(x)===nk(i.c))})),keys=[...hc.map(k=>'c:'+k),...hi.map(i=>'k:'+i.c)];if(KIOSK&&!keys.includes(scs))return head('نظرسنجی دوره','')+'<div class="card mu">این نظرسنجی هنوز فعال نیست یا لینک معتبر نیست.</div>';
-if(!keys.includes(scs))scs=keys[0]||'';
-if(!keys.length)return head('نظرسنجی دوره','نظرسنجی فقط برای دوره‌های برگزارشده است')+'<div class="card mu">هنوز دوره‌ای برگزار نشده است. بعد از ثبت حضور و غیاب یک دوره، اینجا نمایش داده می‌شود.</div>';
-const cd=cdet(),R0=roster().filter(o=>o.u===sgrp&&!o.left),CR=crewOf(cd),R=KIOSK?CR:R0;
-const csel3=`<select data-a="sc" style="width:100%;margin-bottom:12px">${hc.length?`<optgroup label="دوره‌های برگزارشده">${hc.map(k=>`<option value="c:${esc(k)}"${'c:'+k===cd.key?' selected':''}>${esc(courses[k].title)}</option>`).join('')}</optgroup>`:''}${hi.length?`<optgroup label="دوره‌های برگزارشده از لیست این واحد">${hi.map(i=>`<option value="k:${esc(i.c)}"${'k:'+i.c===cd.key?' selected':''}>${esc(i.t)}</option>`).join('')}</optgroup>`:''}</select>`;
-const usel=`<select data-a="sg" style="width:100%;margin-bottom:14px">${cat.map(x=>`<option value="${esc(x.id)}"${x.id===sgrp?' selected':''}>${esc(x.name)}</option>`).join('')}</select>`;
-const top=KIOSK?'<div id="kt">'+head('نظرسنجی دوره'+(cd.title?' '+esc(cd.title):''),'نام خود را از فهرست انتخاب کنید و فرم را پر کنید')+'</div>':head('نظرسنجی دوره'+(cd.title?' '+esc(cd.title):''),'دوره و واحد را انتخاب کنید، سپس روی نام هر نفر بزنید و فرم او را پر کنید')+'<button data-a="xsv" style="margin-bottom:12px">خروجی اکسل نتایج نظرسنجی</button><button data-a="xsvf" style="margin-bottom:12px">فرم‌های نظرسنجی (قالب شرکت)</button>'+csel3+usel;
-if(!cd.title)return top+'<div class="card mu">ابتدا یک دوره انتخاب کنید.</div>';
-if(spn&&R.some(o=>o.n===spn)){const n=ans.filter(Boolean).length;
-return top+`<div class="card" style="margin-bottom:12px"><div class="mu">فرم نظرسنجی برای</div><b>${esc(spn)}</b></div>${Q.map((q,i)=>`<div class="card" style="margin-bottom:12px"><b style="font-size:14px">${fa(i+1)}. ${q}</b><div class="sc">${[1,2,3,4,5,6,7,8,9,10].map(v=>`<button class="${ans[i]===v?'s':''}" data-a="a" data-i="${i}" data-v="${v}">${fa(v)}</button>`).join('')}</div></div>`).join('')}${SVT.map((q,i)=>`<div class="card" style="margin-bottom:12px"><b style="font-size:14px">${fa(14+i)}. ${q}</b><textarea id="sv_${14+i}" style="margin-top:10px"></textarea></div>`).join('')}<button class="acc" style="width:100%;min-height:48px" data-a="send" ${n<13||!db?'disabled':''}>ثبت نظر (${fa(n)} از ۱۳)</button><button data-a="sback" style="width:100%;margin-top:8px">بازگشت به لیست نفرات</button><div class="mu" style="margin-top:8px">${esc(msg)}</div>`}
-const dn=R.filter(o=>didSv(o,cd)).length;
-const rem=CR.filter(o=>!didSv(o,cd));if(!CR.some(o=>o.n===qsel))qsel=(rem[0]||CR[0]||{n:''}).n;
-const fastCard=admin&&!KIOSK&&CR.length?`<div class="card" style="margin-bottom:12px"><b>⚡ ورود سریع از روی برگه</b><div class="mu" style="margin:6px 0 10px;line-height:1.9">برای هر برگه، ۱۳ نمره را پشت‌سرهم بنویسید. یا بدون فاصله (عدد ۱۰ را با ۰ بنویسید) مثل <span dir="ltr">9870910987659</span>، یا با فاصله بین اعداد. بعد از ثبت، خودکار می‌رود سراغ نفر بعدی.</div><select data-a="qp" style="width:100%;margin-bottom:10px">${CR.map(o=>`<option value="${esc(o.n)}"${o.n===qsel?' selected':''}>${didSv(o,cd)?'✓ ':''}${esc(o.n)}</option>`).join('')}</select><input id="qs_d" inputmode="numeric" dir="ltr" autocomplete="off" placeholder="نمره‌های ۱۳ سؤال" value="${esc(qsv)}"><details style="margin-bottom:10px"><summary class="mu" style="cursor:pointer">پیشنهاد و انتقاد (اختیاری)</summary><textarea id="qs_1" placeholder="${esc(SVT[0])}" style="margin-top:8px"></textarea><textarea id="qs_2" placeholder="${esc(SVT[1])}" style="margin-top:8px"></textarea></details><button class="acc" data-a="qsend" style="width:100%;min-height:46px">ثبت و نفر بعدی</button><div class="mu" style="margin-top:8px">${fa(CR.filter(o=>didSv(o,cd)).length)} از ${fa(CR.length)} نفر ثبت شده · ${esc(msg)}</div></div>`:'';
-const qrLink=(()=>{const C0=window.GH_CONFIG||{},base=location.protocol==='file:'&&C0.owner?'https://'+C0.owner+'.github.io/'+C0.repo+'/':location.origin+location.pathname;return base+'?sv='+encodeURIComponent(cd.key)})();
-const qrSvg=(()=>{try{const q=qrcode(0,'M');q.addData(qrLink);q.make();return q.createSvgTag({cellSize:4,margin:2,scalable:true})}catch(e){return''}})();
-const qrCard=admin&&!KIOSK?`<div class="card" style="margin-bottom:12px"><b>📱 فرم آنلاین برای شرکت‌کنندگان</b><div class="mu" style="margin:6px 0 10px;line-height:1.9">آخر کلاس این QR را نشان بدهید تا هر نفر با گوشی خودش نام خود را انتخاب کند و فرم را پر کند. نظرها خودکار وارد برنامه می‌شوند (تا چند دقیقه بعد در حساب مدیر دیده می‌شوند).${window.__inbox&&!__inbox.ok()?' <b style="color:var(--not)">توجه: صندوق ورودی هنوز تنظیم نشده و نظرهای آنلاین ثبت نمی‌شوند.</b>':''}</div>${qrSvg?`<div style="background:#fff;padding:8px;border-radius:12px;width:210px;max-width:100%;margin:0 auto 10px">${qrSvg}</div>`:''}<div class="mu" dir="ltr" style="word-break:break-all;margin-bottom:8px">${esc(qrLink)}</div><button data-a="qlink" style="width:100%">کپی لینک</button><button class="acc" data-a="kstart" style="width:100%;margin-top:8px;min-height:46px">▶️ شروع حالت نوبتی روی این گوشی</button><div class="mu" style="margin-top:6px">برای خروج از حالت نوبتی، ۵ بار پشت‌سرهم روی عنوان صفحه بزنید.</div></div>`:'';
-const kBan=KIOSK&&msg?`<div id="kban" class="card" style="margin-bottom:12px;background:var(--pri);color:#fff;border:0;font-size:16px">${esc(msg)} · ممنون از مشارکت شما 🙏</div>`:'';
-return top+kBan+fastCard+qrCard+`<div class="card"><b>${esc(u.name||'')}</b> <span class="mu">· ${fa(dn)} از ${fa(R.length)} نفر ${KIOSK?'نظر داده‌اند':'ثبت شده'}</span>${KIOSK?'<input id="ksr" placeholder="🔍 جستجوی نام شما..." autocomplete="off" style="margin-top:12px">':''}${(KIOSK?R.filter(o=>!didSv(o,cd)):R).map(o=>`<button data-a="sp" data-n="${esc(o.n)}" data-u="${esc(o.u)}" style="display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:8px;text-align:start;${KIOSK?'min-height:54px;font-size:16px':''}"><span>${esc(o.n)}</span>${didSv(o,cd)?chip('ثبت شد',okc):chip('باقی‌مانده',plc)}</button>`).join('')||(KIOSK&&R.length?'<div class="mu" style="margin-top:14px;font-size:16px">🎉 همه نظر خود را ثبت کرده‌اند. ممنون!</div>':'<div class="mu" style="margin-top:10px">نفری برای این واحد ثبت نشده است.</div>')}</div><div class="mu" style="margin-top:8px">${esc(msg)}</div>`}
+let scs=KP||'',spn='',qsel='',qsv='',svPerson=null,svEditId='',svDraft=['',''],qsDraft=['',''],svBusy=false,svDone='',svReportUnit='',svUnit='',svMode='people',svReturn='people',svSearch='',phoneDemo=false,ksStep=0,ksReview=false;
+const svStateCache=Object.create(null);
+const svDatasetReady={courses:false,attendance:false,surveys:false,people:false,catalog:false};
+const legacySurveyCourse=(code,title='')=>{
+ const heldKeys=cl().filter(held),matches=heldKeys.filter(k=>cCodes(courses[k]).some(x=>x&&code&&nk(x)===nk(code)));
+ if(matches.length===1)return matches[0];if(matches.length>1)return '';
+ const name=nn(title);const byTitle=name?heldKeys.filter(k=>nn(courses[k].title)===name):[];return byTitle.length===1?byTitle[0]:'';
+};
+const cdet=()=>{let k=scs||('c:'+cid);if(k.startsWith('k:')){const code=k.slice(2),it=cat.flatMap(u=>u.items||[]).find(x=>x.c===code),id=legacySurveyCourse(code,it&&it.t);k=id?'c:'+id:k}const id=k.startsWith('c:')?k.slice(2):'',c=courses[id];return{course:c?id:'',ccode:'',title:c?c.title:'',key:k}};
+const surveyCourse=(s,cd)=>!!cd.course&&(s.course?s.course===cd.course:legacySurveyCourse(s.ccode,s.ctitle)===cd.course);
+const surveyPerson=(s,o)=>s.personId&&o.id?s.personId===o.id:nn(s.person)===nn(o.n)&&(!s.group||!o.u||s.group===o.u);
+const registeredSv=(o,cd)=>sv.filter(s=>surveyCourse(s,cd)&&surveyPerson(s,o)).sort((a,b)=>(b.editedAt||b.at||0)-(a.editedAt||a.at||0))[0];
+// A participant must have an explicit present mark in at least one saved session of this exact course.
+const isPresentMark=v=>v===true||v===1||v==='1';
+function crewOf(cd){
+ const c=courses[cd.course];if(!c)return [];
+ const out=new Map(),R=roster(),groups=c.groups||{};
+ const entries=Object.values(att).filter(a=>a.course===cd.course&&groups[a.group]&&Array.isArray(a.marks)).sort((a,b)=>(+a.session||1)-(+b.session||1));
+ for(const a of entries){const g=groups[a.group];(g.members||[]).forEach((raw,i)=>{
+  if(!isPresentMark(a.marks[i])||!String(raw||'').trim())return;
+  const name=String(raw).trim(),exact=R.filter(o=>nn(o.n)===nn(name)),fuzzy=exact.length?exact:R.filter(o=>same(o.n,name)),unit=g.unit||(cat.some(x=>x.id===a.group)?a.group:''),matches=unit?fuzzy.filter(o=>o.u===unit):fuzzy;
+  const o=matches.length===1?matches[0]:fuzzy.length===1?fuzzy[0]:null;
+  const u=unit||(o&&o.u)||((c.units||[]).length===1?c.units[0]:'');
+  const sid=o&&o.id?'id:'+o.id:'member:'+nn(name)+'|'+u;
+  const rec=out.get(sid)||{n:o?o.n:name,u,id:o?o.id:'',sid,courseGroup:a.group,courseCode:g.code||c.code||'',dates:[]};
+  const d=(c.sessions||[])[(+a.session||1)-1];if(d&&!rec.dates.includes(d))rec.dates.push(d);out.set(sid,rec)
+ })}
+ return [...out.values()].sort((a,b)=>a.n.localeCompare(b.n,'fa'));
+}
+const rowsForSurvey=cd=>crewOf(cd).map(o=>{const r=registeredSv(o,cd);return r?{...r,_attendee:o}:null}).filter(Boolean);
+const surveyReceiptKey='ea_survey_receipts_'+(window.GH_CONFIG?window.GH_CONFIG.owner+'/'+window.GH_CONFIG.repo:'local');
+let surveyReceipts=(()=>{try{return new Set(JSON.parse(localStorage.getItem(surveyReceiptKey)||'[]'))}catch(e){return new Set()}})();
+const surveyIdentity=(o,cd)=>JSON.stringify([cd.key,o.id?'id:'+o.id:'name:'+nn(o.n)+'|'+(o.u||'')]);
+const rememberSv=(o,cd)=>{surveyReceipts.add(surveyIdentity(o,cd));try{localStorage.setItem(surveyReceiptKey,JSON.stringify([...surveyReceipts]))}catch(e){}};
+const didSv=(o,cd)=>!!registeredSv(o,cd)||(!admin||KIOSK)&&surveyReceipts.has(surveyIdentity(o,cd));
+const surveyId=async(o,cd)=>'sv_'+Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(surveyIdentity(o,cd))))).map(b=>b.toString(16).padStart(2,'0')).join('');
+const resetSvForm=()=>{spn='';svPerson=null;svEditId='';ans=Array(13).fill(null);svDraft=['',''];ksStep=0;ksReview=false};
+const resetQuickSv=()=>{qsel='';qsv='';qsDraft=['','']};
+const validScore=v=>Number.isInteger(v)&&v>=0&&v<=10;
+const tone=v=>'hsl('+(v<=5?v*9:45+(v-5)*20)+' 78% '+(49-v*.95)+'%)';
+const scaleKey=()=>'<div class="spectrum"><span>۰</span><i></i><span>۱۰</span></div>';
+const surveyBase=()=>location.protocol==='file:'&&window.GH_CONFIG?'https://'+GH_CONFIG.owner+'.github.io/'+GH_CONFIG.repo+'/':location.origin+location.pathname;
+const stepBand=(i,n,total)=>`<div class="ks-progress"><div class="ks-progress-top"><b>${i===total?'بازخورد پایانی':'سؤال '+fa(i+1)+' از '+fa(total)}</b><span>${fa(Math.round(n*100/total))}٪ تکمیل</span></div><div class="ks-progress-track"><i style="width:${n*100/total}%"></i></div></div>`;
+function scorePanel(i,q,chosen,rate,prev,next,group){
+ return `<section class="ks-card ks-question"><div class="ks-category">${esc(group)}</div><h2>${esc(q)}</h2><div class="ks-faces" aria-hidden="true"><span>😞</span><span>😐</span><span>🙂</span><span>🤩</span></div><div class="ks-scale"><span>۰ · کمترین امتیاز</span><span>۱۰ · بیشترین امتیاز</span></div>${scaleKey()}<div class="ks-scoregrid">${Array.from({length:11},(_,v)=>`<button data-a="${rate}" style="--v:${tone(v)}" data-i="${i}" data-v="${v}" class="${chosen===v?'ks-picked':''}" aria-pressed="${chosen===v}">${fa(v)}</button>`).join('')}</div><div class="ks-note">با انتخاب امتیاز به سؤال بعد می‌روید.</div><div class="ks-step-controls"><button data-a="${prev}" ${rate==='kscore'&&!ksReview&&!i?'disabled':''}>قبلی</button><button class="ks-next" data-a="${next}" ${validScore(chosen)?'':'disabled'}>ادامه</button></div></section>`
+}
+const usePhone=()=>phoneDemo||KIOSK||matchMedia('(max-width:760px)').matches&&view()==='survey'&&(!admin||!!spn&&!svEditId);
+const surveyScores=s=>(s.scores||[]).filter(v=>v!=null&&v!=='').map(Number).filter(validScore);
+const surveyNumber=(s,i)=>{const raw=s.scores?.[i];return raw!=null&&raw!==''&&validScore(+raw)?+raw:null};
+const svAverage=a=>a.length?fa(avg(a).toFixed(2)):'—';
+const hasSvComment=r=>!!(String(r.c1||'').trim()||String(r.c2||'').trim());
+const svUnitName=id=>(cat.find(x=>x.id===id)||{}).name||id||'بدون واحد';
+const svUnitOptions=(L,sel)=>'<option value="">همه واحدها</option>'+[...new Set(L.map(o=>o.u))].filter(Boolean).map(id=>'<option value="'+esc(id)+'"'+(id===sel?' selected':'')+'>'+esc(svUnitName(id))+'</option>').join('');
+const svStatus=cd=>svStateCache[cd.course]||{ready:false,pending:false,closed:false,error:false,checked:0,changedAt:0};
+const svKnownOpen=cd=>{const x=svStatus(cd);return x.ready&&!x.error&&!x.closed};
+function cacheSvState(course,v){svStateCache[course]={ready:true,pending:false,closed:!!v.closed,error:false,checked:Date.now(),changedAt:+v.changedAt||0};return svStateCache[course]}
+function syncSvState(cd,force=false){
+ if(!db||typeof db.getSurveyState!=='function'||!cd.course)return Promise.resolve(svStatus(cd));
+ const course=cd.course,prev=svStatus(cd);if(prev.pending)return prev.task||Promise.resolve(prev);
+ if(!force&&Date.now()-prev.checked<60000)return Promise.resolve(prev);
+ const item={...prev,pending:true};svStateCache[course]=item;
+ const task=Promise.resolve().then(()=>db.getSurveyState(course)).then(v=>{
+  // A local manager may have closed/reopened while the fetch was in flight.
+  if(svStateCache[course]!==item)return svStatus(cd);
+  const x=cacheSvState(course,v);
+  if(view()==='survey'&&cdet().course===course&&(!prev.ready||prev.error||prev.closed!==x.closed||prev.changedAt!==x.changedAt))render(true);
+  return x;
+ }).catch(e=>{
+  if(svStateCache[course]!==item)return svStatus(cd);
+  const x={...prev,pending:false,error:true,checked:Date.now()};svStateCache[course]=x;
+  if(view()==='survey'&&cdet().course===course&&!prev.error)render(true);return x;
+ });
+ item.task=task;return task;
+}
+const SV_GROUPS=[['کیفیت تدریس','#2563eb'],['محتوای آموزشی','#8b5cf6'],['برگزاری و امکانات','#d97706'],['رضایت کلی','#0d9488']];
+const svGroup=i=>SV_GROUPS[i<5?0:i<9?1:i<12?2:3];
+const svPayload=(cd,o,scores,draft)=>{const c=courses[cd.course]||{};return{course:cd.course,ccode:cd.ccode,ctitle:cd.title,group:o.u,person:o.n,personId:o.id||'',courseGroup:o.courseGroup,courseCode:o.courseCode,courseInstructor:c.instructor||'',courseOrg:c.org||'',scores:scores.slice(),c1:draft[0],c2:draft[1],at:Date.now()}};
+function svStateControl(cd){
+ const x=svStatus(cd),label=x.ready&&!x.error?(x.closed?'نظرسنجی بسته است':'نظرسنجی باز است'):(x.error?'وضعیت اتصال نامشخص است':'در حال بررسی وضعیت نظرسنجی');
+ const cls=x.ready&&!x.error?(x.closed?'closed':''):'checking';
+ return `<div class="sv-status-panel"><div><div class="sv-status-text"><i class="sv-status-dot ${cls}"></i>${label}</div>${x.ready&&x.changedAt?'<div class="mu" style="margin-top:4px">آخرین تغییر: '+esc(jd(x.changedAt))+'</div>':''}${x.error?'<div class="mu" style="margin-top:5px">برای تغییر وضعیت اتصال را بررسی کنید.</div>':''}</div>${x.ready&&!x.error?'<button class="'+(x.closed?'sv-reopen-btn':'sv-close-btn')+'" data-a="svtoggle" data-v="'+(x.closed?'open':'close')+'" '+(svBusy?'disabled':'')+'>'+(x.closed?'باز کردن مجدد نظرسنجی':'بستن نظرسنجی دوره')+'</button>':'<button data-a="svstatecheck" '+(x.pending?'disabled':'')+'>بررسی مجدد</button>'}</div>`
+}
+function surveyResults(cd,C){
+ if(!admin||KIOSK)return '';
+ const all=rowsForSurvey(cd),units=[...new Set(C.map(o=>o.u))];if(svReportUnit&&!units.includes(svReportUnit))svReportUnit='';
+ const eligible=C.filter(o=>!svReportUnit||o.u===svReportUnit),L=all.filter(r=>!svReportUnit||r._attendee.u===svReportUnit),scores=L.flatMap(surveyScores),comments=L.filter(hasSvComment),remaining=Math.max(0,C.length-all.length),rate=C.length?Math.round(all.length/C.length*100):0;
+ const points=Q.map((q,i)=>{const A=L.map(s=>surveyNumber(s,i)).filter(x=>x!==null);return {q,n:i+1,v:A.length?avg(A):null,count:A.length,color:A.length?tone(avg(A)):'transparent'}});
+ const chart=`<div class="sv-chart"><div class="sv-row-note">میانگین هر سؤال (از ۱۰)</div><div class="sv-chart-scroll"><div class="sv-plot-wrap"><div class="sv-chart-main"><div class="sv-chart-values">${points.map(x=>`<span>${x.v===null?'—':fa(x.v.toFixed(1))}</span>`).join('')}</div><div class="sv-gridplot">${points.map(x=>`<div class="sv-chart-bar" role="meter" aria-label="${esc(x.q)}" aria-valuemin="0" aria-valuemax="10" aria-valuenow="${x.v??0}" title="${esc(x.q)}: ${x.v===null?'بدون پاسخ':fa(x.v.toFixed(2))}"><i style="height:${(x.v||0)*10}%;--sv-color:${x.color}"></i></div>`).join('')}</div><div class="sv-chart-labels">${points.map(x=>`<span>${fa(x.n)}</span>`).join('')}</div></div><div class="sv-axis"><span>۱۰</span><span>۵</span><span>۰</span></div></div></div>${scaleKey()}<details class="sv-chart-key"><summary>عنوان و امتیاز دقیق ۱۳ سؤال</summary><div class="sv-key-grid">${points.map(x=>`<div class="sv-key-item" style="--sv-color:${x.color}"><b>${fa(x.n)}. ${x.v===null?'—':fa(x.v.toFixed(2))}</b><span>${esc(x.q)}</span></div>`).join('')}</div></details></div>`;
+ const responses=comments.map(r=>`<div class="sv-response"><div class="sv-report-head"><div><b>${esc(r.person||r._attendee.n)}</b><div class="mu">${esc(svUnitName(r._attendee.u))}</div></div><button data-a="svedit" data-id="${esc(r.id)}">ویرایش</button></div>${[r.c1,r.c2].map((t,i)=>String(t||'').trim()?'<div class="mu" style="margin-top:8px">'+(i===0?'پیشنهادات و انتقادات':'توضیحات تکمیلی')+'</div><div class="sv-comment">'+esc(t)+'</div>':'').join('')}</div>`).join('');
+ return `<section class="card sv-results"><div class="sv-report-head"><b>مشارکت کل دوره</b><button data-a="svrefresh">دریافت نظرات جدید</button></div><div class="sv-counts"><div class="sv-count total"><span class="mu">افراد حاضر</span><strong>${fa(C.length)}</strong></div><div class="sv-count done"><span class="mu">نظر داده‌اند</span><strong>${fa(all.length)}</strong></div><div class="sv-count pending"><span class="mu">هنوز نظر نداده‌اند</span><strong>${fa(remaining)}</strong></div></div><div class="sv-participation"><div class="sv-participation-track" role="progressbar" aria-label="میزان مشارکت" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${rate}"><i style="width:${rate}%"></i></div><b>${fa(rate)}٪ مشارکت</b></div></section>${svStateControl(cd)}<section class="card sv-results"><div class="sv-report-head"><b>نتایج نظرسنجی</b><select data-a="svru" aria-label="فیلتر واحد گزارش">${svUnitOptions(C,svReportUnit)}</select></div><div class="sv-ministats"><span>میانگین: <strong>${svAverage(scores)}</strong> از ۱۰</span><span>فرم‌ها: <strong>${fa(L.length)}</strong> از ${fa(eligible.length)}</span><span>نظر متنی: <strong>${fa(comments.length)}</strong></span></div>${L.length?chart:'<div class="mu" style="margin-top:12px">هنوز پاسخی برای این انتخاب ثبت نشده است.</div>'}</section><section class="card"><b>پاسخ‌ها و پیشنهادات ثبت‌شده</b> <span class="mu">(${fa(comments.length)})</span>${responses||'<div class="mu sv-comment-empty">هنوز نظر متنی ثبت نشده است.</div>'}</section>`
+}
+const parseSc=t=>{t=String(t||'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).trim();if(/^\d+$/.test(t)&&t.length===13)return t.split('').map(x=>x==='0'?10:+x);return t.split(/[\s,،.\-\/]+/).filter(Boolean).map(Number)};
+const ksBrand=()=>'<div class="ks-brand"><div class="ks-brand-icon" aria-hidden="true">✓</div><div><b>ایستانوآوران نیرو</b><span>واحد آموزش</span></div></div>';
+const ksWrap=inner=>'<div class="ks-shell">'+ksBrand()+inner+'</div>';
+const ksNotice=(title,text,kind='info',retry=false)=>ksWrap(`<div class="ks-card ks-end"><div class="ks-endicon ${kind==='closed'?'ks-closed-icon':''}">${kind==='closed'?'🔒':kind==='loading'?'<div class="ks-loading"></div>':'!'}</div><h2>${esc(title)}</h2><p>${esc(text)}</p>${retry?'<button class="ks-primary" data-a="svstatecheck">تلاش مجدد</button>':''}</div>`);
+function kioskSurvey(cd,C){
+ const co=courses[cd.course]||{},state=svStatus(cd),answered=ans.filter(validScore).length;
+ if(svDone)return ksWrap(`<div class="ks-card ks-end" role="status"><div class="ks-endicon">✓</div><h2>از مشارکت شما سپاسگزاریم!</h2><p><strong style="color:var(--tx)">${esc(svDone)}</strong><br>${phoneDemo?'پایان پیش‌نمایش. پاسخی ثبت نشد.':'پاسخ شما با موفقیت ثبت شد. نظر شما به بهبود دوره‌های آموزشی آینده کمک می‌کند.'}</p><button class="ks-secondary" data-a="svnext">بازگشت به فهرست افراد</button></div>`);
+ if(state.closed)return ksNotice('نظرسنجی این دوره بسته شده است','مهلت پاسخ‌گویی به '+cd.title+' پایان یافته است. از همراهی شما سپاسگزاریم.','closed',true);
+ if(!state.ready||state.error)return state.error?ksNotice('ارتباط با نظرسنجی برقرار نیست','اینترنت دستگاه را بررسی کنید و دوباره تلاش کنید. پاسخ‌های واردشده در همین صفحه محفوظ هستند.','info',true):ksNotice('در حال آماده‌سازی نظرسنجی','لطفاً چند لحظه صبر کنید.','loading');
+ const feedback=msg?'<div class="ks-feedback" role="status">'+esc(msg)+'</div>':'';
+ if(!spn||!svPerson){
+  const pending=C.filter(o=>!didSv(o,cd));
+  return ksWrap(`<div class="ks-hero" id="kt"><div class="ks-eyebrow">نظرسنجی دوره آموزشی</div><h1>${esc(cd.title)}</h1><div class="ks-sub">از تجربه شما یاد می‌گیریم؛ به ما بگویید این دوره چطور بود.</div><div class="ks-hero-meta"><span>۱۳ سؤال امتیازی</span><span>۲ سؤال اختیاری</span>${co.instructor?'<span>مدرس: '+esc(co.instructor)+'</span>':''}</div></div>${feedback}<div class="ks-card"><h2>نام خودتان را انتخاب کنید</h2><div class="ks-note">با انتخاب نام، پرسشنامه شروع می‌شود.</div><input id="ksr" class="ks-search" aria-label="جستجوی نام" autocomplete="off" placeholder="جستجوی نام یا نام خانوادگی" value="${esc(svSearch)}"><div class="ks-list">${pending.map(o=>`<button class="ks-user" data-a="sp" data-sid="${esc(o.sid)}" data-n="${esc(o.n)}" data-sv-name="${esc(o.n)}" style="display:${nn(o.n).includes(nn(svSearch))?'flex':'none'}"><span class="ks-user-name"><span class="ks-avatar" aria-hidden="true">${esc(String(o.n||'?').trim().slice(0,1))}</span><span class="ks-user-label">${esc(o.n)}</span></span><span class="ks-arrow" aria-hidden="true">‹</span></button>`).join('')||'<div class="ks-note">'+(C.length?'همه افراد حاضر پاسخ داده‌اند.':'برای این دوره هنوز فرد حاضری ثبت نشده است.')+'</div>'}</div></div>`)
+ }
+ const pos=Math.max(0,Math.min(Q.length,ksStep)),isEnd=pos===Q.length,pct=Math.round(answered/Q.length*100);
+ const heading=`<div class="ks-step-head" id="kt"><div><div class="mu" style="font-size:11px">${esc(svPerson.n)}</div><h1>${esc(cd.title)}</h1></div><button data-a="sback" ${svBusy?'disabled':''}>خروج از فرم</button></div><div class="ks-progress"><div class="ks-progress-top"><b>${isEnd?'پیشنهادات و ثبت نهایی':'سؤال '+fa(pos+1)+' از '+fa(Q.length)}</b><span>${fa(pct)}٪ تکمیل</span></div><div class="ks-progress-track" role="progressbar" aria-label="پیشرفت پاسخ‌دهی" aria-valuemin="0" aria-valuemax="13" aria-valuenow="${answered}"><i style="width:${pct}%"></i></div></div>`;
+ if(!isEnd){
+  return ksWrap(heading+feedback+scorePanel(pos,Q[pos],ans[pos],'kscore','kprev','knext',svGroup(pos)[0]))
+ }
+ return ksWrap(heading+feedback+`<div class="ks-card ks-comment"><h2>چطور بهتر شویم؟</h2><p class="ks-note">در صورت تمایل، پیشنهاد یا نظر خود را بنویسید. هر دو پاسخ اختیاری هستند.</p><label for="sv_14">پیشنهادات و انتقادات شما برای دوره‌های آینده</label><textarea id="sv_14" placeholder="پیشنهاد شما..." ${svBusy?'disabled':''}>${esc(svDraft[0])}</textarea><label for="sv_15">توضیحات تکمیلی</label><textarea id="sv_15" placeholder="اگر نکته دیگری دارید..." ${svBusy?'disabled':''}>${esc(svDraft[1])}</textarea><details class="ks-review"><summary>بازبینی و تغییر امتیازهای ۱۳ سؤال</summary><div class="ks-review-grid">${Q.map((q,i)=>`<button data-a="kedit" data-i="${i}" title="${esc(q)}" aria-label="ویرایش امتیاز سؤال ${fa(i+1)}" ${svBusy?'disabled':''}><small>سؤال ${fa(i+1)}</small><strong>${validScore(ans[i])?fa(ans[i]):'—'}</strong></button>`).join('')}</div></details><button class="ks-primary" data-a="send" ${answered!==Q.length||svBusy||!db?'disabled':''}>${svBusy?'در حال ثبت…':'ثبت نهایی نظر'}</button><button class="ks-secondary" style="margin-top:9px" data-a="kprev" ${svBusy?'disabled':''}>بازگشت به سؤال قبلی</button></div>`)
+}
+function sur(){
+ if(KIOSK&&(!db||window.__dataReady===false||!Object.values(svDatasetReady).every(Boolean)))return ksNotice('در حال آماده‌سازی نظرسنجی','لطفاً چند لحظه صبر کنید.','loading');
+ ensure();
+ const hc=cl().filter(held);
+ if(KIOSK&&scs.startsWith('k:')){const cd0=cdet();if(cd0.course)scs=cd0.key}
+ const keys=hc.map(k=>'c:'+k);
+ if(KIOSK&&!keys.includes(scs))return ksNotice('نظرسنجی در دسترس نیست','این لینک معتبر نیست یا حضور و غیاب دوره هنوز ثبت نشده است.','info');
+ if(!keys.includes(scs))scs=keys[0]||'';
+ if(!keys.length)return head('نظرسنجی دوره','نظرسنجی فقط برای دوره‌های برگزارشده است')+'<div class="card mu">بعد از ثبت حضور و غیاب یک دوره، اینجا نمایش داده می‌شود.</div>';
+ const cd=cdet(),C=crewOf(cd),isManager=admin&&!KIOSK;
+ syncSvState(cd);
+ if(phoneDemo)return '<div style="max-width:460px;margin:auto"><button data-a="demoEnd" style="margin-bottom:12px">بستن پیش‌نمایش گوشی</button>'+kioskSurvey(cd,[{sid:'sample',n:'کاربر آزمایشی',u:''}])+'</div>';
+ if(usePhone())return kioskSurvey(cd,C);const state=svStatus(cd),open=svKnownOpen(cd);
+ if(svUnit&&!C.some(o=>o.u===svUnit))svUnit='';
+ const R=KIOSK?C:C.filter(o=>!svUnit||o.u===svUnit),dn=R.filter(o=>didSv(o,cd)).length;
+ const toolbar=KIOSK?'':`<div class="sv-toolbar"><select data-a="sc" aria-label="دوره آموزشی">${hc.map(k=>`<option value="c:${esc(k)}"${'c:'+k===cd.key?' selected':''}>${esc(courses[k].title)}</option>`).join('')}</select><select data-a="svu" aria-label="واحد شرکت‌کنندگان">${svUnitOptions(C,svUnit)}</select></div>`;
+ const tabs=isManager?`<nav class="sv-tabs" aria-label="روش ثبت و نتایج">${[['people','انتخاب نفر'],['quick','ورود سریع'],['qr','بارکد QR'],['results','نتایج دوره']].map(([m,t])=>`<button data-a="svmode" data-v="${m}" ${svBusy?'disabled':''} ${!spn&&svMode===m?'aria-current="page"':''}>${t}</button>`).join('')}</nav>`:'';
+ const exportBar=isManager&&!spn?`<div class="sv-export"><button data-a="xsvf">اکسل فرم‌های فردی (قالب شرکت)</button><button class="pri" data-a="xsv">اکسل جامع کل دوره</button></div>`:'';
+ const top=KIOSK?'<div id="kt">'+head('نظرسنجی دوره '+esc(cd.title),'نام خود را از فهرست انتخاب کنید')+'</div>':head('نظرسنجی دوره '+esc(cd.title),'')+toolbar+tabs+exportBar;
+ const wrap=body=>'<div class="sv-shell">'+top+body+'</div>';
+ if(!cd.title)return wrap('<div class="card mu">ابتدا یک دوره انتخاب کنید.</div>');
+ if(svDone&&KIOSK)return wrap(`<div class="card sv-confirm" role="status"><div class="sv-confirm-mark">✓</div><h2>نظر شما ثبت شد</h2><p>${esc(svDone)} عزیز، از مشارکت شما سپاسگزاریم.</p><div class="mu">پاسخ شما نهایی شده است.</div><button data-a="svnext" style="width:100%;margin-top:20px">بازگشت به فهرست افراد</button></div>`);
+ const status=msg?`<div class="card" role="status" style="margin-bottom:12px">${esc(msg)}</div>`:'';
+ if(spn&&svPerson&&(!svEditId&&!open)){return wrap(status+svStateControl(cd)+'<div class="card sv-state-note">ثبت پاسخ جدید در حال حاضر امکان‌پذیر نیست. پیش‌نویس شما محفوظ است.</div>')}
+ if(spn&&svPerson){const n=ans.filter(validScore).length;
+  return wrap(`<div class="sv-backtop"><div><div class="mu">${svEditId?'ویرایش پاسخ ثبت‌شده':'فرم نظرسنجی برای'}</div><b>${esc(spn)}</b></div><button data-a="sback" ${svBusy?'disabled':''}>${svEditId?'لغو و بازگشت':'بازگشت به صفحه نظرسنجی'}</button></div>${status}${scaleKey()}${Q.map((q,i)=>`<div class="card" style="margin-bottom:12px"><b style="font-size:14px">${fa(i+1)}. ${q}</b><div class="sc">${[0,1,2,3,4,5,6,7,8,9,10].map(v=>`<button style="--v:${tone(v)}" ${svBusy?'disabled':''} class="${ans[i]===v?'s':''}" data-a="a" data-i="${i}" data-v="${v}">${fa(v)}</button>`).join('')}</div></div>`).join('')}${SVT.map((q,i)=>`<div class="card" style="margin-bottom:12px"><label for="sv_${14+i}" style="font-size:14px;font-weight:600">${fa(14+i)}. ${q}</label><textarea id="sv_${14+i}" placeholder="اختیاری" ${svBusy?'disabled':''} style="margin-top:10px;min-height:100px">${esc(svDraft[i])}</textarea></div>`).join('')}<button class="acc" style="width:100%;min-height:48px" data-a="send" ${n<13||!db||svBusy?'disabled':''}>${svBusy?'در حال ثبت…':svEditId?'ذخیره تغییرات':'ثبت نهایی نظر ('+fa(n)+' از ۱۳)'}</button><button data-a="sback" ${svBusy?'disabled':''} style="width:100%;margin-top:8px">بازگشت بدون ثبت</button>`)}
+ if(isManager&&svMode==='results')return wrap(status+surveyResults(cd,C));
+ if(isManager&&svMode==='quick'){
+  if(!open)return wrap(status+svStateControl(cd)+'<div class="card sv-state-note">ثبت سریع پاسخ جدید پس از باز شدن نظرسنجی امکان‌پذیر است.</div>');
+  const rem=R.filter(o=>!didSv(o,cd));if(!rem.some(o=>o.sid===qsel))qsel=(rem[0]||{sid:''}).sid;
+  return wrap(status+`<div class="card"><b>ورود سریع از روی برگه</b><div class="sv-row-note">${fa(dn)} از ${fa(R.length)} نفر حاضر ثبت شده‌اند.</div>${rem.length?`<div class="mu" style="margin:5px 0 10px">برای ثبت نمره صفر، ۱۳ امتیاز از ۰ تا ۱۰ را با فاصله بنویسید. در روش ۱۳ رقمی بدون فاصله، ۰ همچنان به معنی ۱۰ است.</div><select data-a="qp" aria-label="انتخاب نفر" style="width:100%;margin-bottom:10px">${rem.map(o=>`<option value="${esc(o.sid)}"${o.sid===qsel?' selected':''}>${esc(o.n)}${!svUnit?' – '+esc(svUnitName(o.u)):''}</option>`).join('')}</select><input id="qs_d" inputmode="text" dir="ltr" autocomplete="off" placeholder="نمره‌های ۱۳ سؤال" value="${esc(qsv)}"><details ${qsDraft.some(Boolean)?'open':''} style="margin-bottom:10px"><summary class="mu" style="cursor:pointer">پیشنهاد و انتقاد (اختیاری)</summary><textarea id="qs_1" placeholder="${esc(SVT[0])}" style="margin-top:8px">${esc(qsDraft[0])}</textarea><textarea id="qs_2" placeholder="${esc(SVT[1])}" style="margin-top:8px">${esc(qsDraft[1])}</textarea></details><button class="acc" data-a="qsend" ${svBusy?'disabled':''} style="width:100%;min-height:46px">${svBusy?'در حال ثبت…':'ثبت و نفر بعدی'}</button>`:'<div class="mu">'+(R.length?'همه افراد حاضر نظر خود را ثبت کرده‌اند.':'هیچ فرد حاضری در این انتخاب وجود ندارد.')+'</div>'}</div>`)
+ }
+ if(isManager&&svMode==='qr'){
+  if(!open)return wrap(status+svStateControl(cd)+'<div class="card sv-state-note">فرم آنلاین بسته یا وضعیت آن نامشخص است. پس از باز کردن نظرسنجی می‌توانید بارکد را نمایش دهید.</div>');
+  const C0=window.GH_CONFIG||{},base=location.protocol==='file:'&&C0.owner?'https://'+C0.owner+'.github.io/'+C0.repo+'/':location.origin+location.pathname,qrLink=base+'?sv='+encodeURIComponent(cd.key)+'&rev=4';
+  let qrSvg='';try{const q=qrcode(0,'M');q.addData(qrLink);q.make();qrSvg=q.createSvgTag({cellSize:4,margin:4,scalable:true})}catch(e){}
+  return wrap(status+`<div class="card sv-qr-layout"><div><b>بارکد نظرسنجی همین دوره</b><div class="sv-row-note">${fa(C.length)} نفر حاضر؛ فقط افراد دارای حضور ثبت‌شده می‌توانند پاسخ بدهند.</div>${window.__inbox&&!__inbox.ok()?'<div style="color:var(--not);font-size:13px">صندوق ورودی تنظیم نشده است.</div>':''}<div class="sv-qr-copy">${esc(qrLink)}</div><div class="sv-qr-actions"><button data-a="qlink">کپی لینک</button><button data-a="demoStart">پیش‌نمایش گوشی</button><button class="acc" data-a="kstart">شروع حالت نوبتی</button></div></div>${qrSvg?'<div class="sv-qr-box">'+qrSvg+'</div>':''}</div>`)
+ }
+ const list=KIOSK?R.filter(o=>!didSv(o,cd)):R;
+ return wrap(status+(isManager&&!open?svStateControl(cd):'')+`<div class="card"><div class="sv-report-head"><div><b>افراد حاضر در دوره</b> <span class="mu">${fa(dn)} از ${fa(R.length)} نفر ثبت شده</span></div>${isManager?'<button data-a="svrefresh">دریافت پاسخ‌های جدید</button>':''}</div><input id="ksr" placeholder="جستجوی نام..." value="${esc(svSearch)}" autocomplete="off" style="margin-top:12px">${list.map(o=>{const reg=registeredSv(o,cd);return didSv(o,cd)?`<div class="sv-person" data-sv-name="${esc(o.n)}" style="${nn(o.n).includes(nn(svSearch))?'':'display:none'}"><div class="sv-locked"><span>${esc(o.n)}${!svUnit&&!KIOSK?' <small class="mu">'+esc(svUnitName(o.u))+'</small>':''}</span>${chip('ثبت شد',okc)}</div>${isManager&&reg?`<div class="sv-actions"><button data-a="svedit" data-id="${esc(reg.id)}">ویرایش</button><button data-a="xsvone" data-id="${esc(reg.id)}">اکسل فرم</button></div>`:''}</div>`:`<button class="sv-person-button" ${!open?'disabled':''} data-a="sp" data-sid="${esc(o.sid)}" data-n="${esc(o.n)}" data-u="${esc(o.u)}" data-id="${esc(o.id||'')}" data-sv-name="${esc(o.n)}" style="display:${nn(o.n).includes(nn(svSearch))?'flex':'none'};justify-content:space-between;align-items:center;width:100%;margin-top:8px;text-align:start;${KIOSK?'min-height:54px;font-size:16px':''}"><span>${esc(o.n)}${!svUnit&&!KIOSK?' <small class="mu">'+esc(svUnitName(o.u))+'</small>':''}</span>${chip(open?'باقی‌مانده':'ثبت‌نشده',plc)}</button>`}).join('')||(R.length?'<div class="mu">همه افراد حاضر نظر خود را ثبت کرده‌اند.</div>':'<div class="mu" style="margin-top:10px">هیچ فرد دارای حضور ثبت‌شده‌ای برای این انتخاب وجود ندارد.</div>')}</div>`)
+}
 const nn=s=>String(s||'').replace(/[\u200c\s]/g,'').replace(/ي/g,'ی').replace(/ك/g,'ک');
 function lev(a,b){const m=[...Array(a.length+1)].map((_,i)=>[i]);for(let j=1;j<=b.length;j++)m[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)m[i][j]=Math.min(m[i-1][j]+1,m[i][j-1]+1,m[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return m[a.length][b.length]}
 const td=x=>{const m=String(x).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).match(/(\d+)\s*$/);return m?m[1]:''};
@@ -2885,11 +3179,112 @@ function listPages(name,rowsA,k0){return Array.from({length:pgs(rowsA.length,30)
 const colS=s=>'LMNOPQRSTU'[10-s];
 function insPage(x,i){const c={A8:'نام دوره: '+(x.ctitle||''),L8:'کد دوره: '+(x.code||''),A9:'نام مربی: '+(x.instructor||''),A27:'مدرس دوره: '+(x.instructor||''),R3:'Date : '+(x.date||TD())};
  if(/داخل/.test(x.org||''))c.N9=' ☑';if(/خارج/.test(x.org||''))c.S9=' ☑';
- IEQ.forEach((q,k)=>{const s=+(x.scores||[])[k];if(s>=1&&s<=10)c[colS(s)+(12+k)]='✔'});
+ IEQ.forEach((q,k)=>{const s=+(x.scores||[])[k];if(s===0&&x.scores[k]!=null)c['B'+(12+k)]=q+' (امتیاز صفر)';else if(s>=1&&s<=10)c[colS(s)+(12+k)]='✔'});
  IET.forEach((q,k)=>{const a=[x.strengths,x.needs,x.suggest][k];if(a)c['B'+(24+k)]=q+'\n'+a});
  return{n:'ارزیابی '+(i+1),c}}
-function perPage(r,i){const co=courses[r.course]||{},c={A8:'نام دوره: '+(r.ctitle||co.title||''),L8:'کد دوره: '+(co.code||''),A9:'نام مربی: '+(co.instructor||''),A10:'نام واحد: '+slab(r),A28:'نام و نام خانوادگی پرسنل: '+(r.person||''),R3:'Date : '+TD()};
- (r.scores||[]).forEach((s,k)=>{if(s>=1&&s<=10)c[colS(s)+(13+k)]='✔'});if(r.c1)c.B26=SVT[0]+'\n'+r.c1;if(r.c2)c.B27=SVT[1]+'\n'+r.c2;return{n:(r.person||'پاسخ')+' '+(i+1),c}}
+// Survey exports use the embedded original company workbook; no rebuilding of the form layout.
+const svResponseDate=r=>r.at?jd(r.at):'';
+const svExportInfo=(r,cd)=>{const c=courses[cd.course]||{},o=r._attendee||crewOf(cd).find(p=>surveyPerson(r,p))||{},g=(c.groups||{})[r.courseGroup||o.courseGroup]||{};return {title:r.ctitle||cd.title,code:r.courseCode||g.code||r.ccode||o.courseCode||c.code||'',instructor:r.courseInstructor||c.instructor||'',org:r.courseOrg||c.org||'',unit:svUnitName(o.u||r.group),date:svResponseDate(r),person:r.person||o.n||''}};
+const sx=s=>String(s??'').replace(/[\x00-\x08\x0B\x0C\x0E-\x1F]/g,'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+const svExcelText=s=>String(s??'').slice(0,32767);
+const svXMLHeader='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+const svRelBase='http://schemas.openxmlformats.org/officeDocument/2006/relationships/';
+const svPackageRel='http://schemas.openxmlformats.org/package/2006/relationships';
+const svContentNS='http://schemas.openxmlformats.org/package/2006/content-types';
+const svSpreadsheetNS='http://schemas.openxmlformats.org/spreadsheetml/2006/main';
+const svSheetType='application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml';
+const svExcelCell=(addr,value,style=0)=>value==null||value===''?'<c r="'+addr+'" s="'+style+'"/>':typeof value==='number'&&Number.isFinite(value)?'<c r="'+addr+'" s="'+style+'"><v>'+value+'</v></c>':'<c r="'+addr+'" s="'+style+'" t="inlineStr"><is><t xml:space="preserve">'+sx(svExcelText(value))+'</t></is></c>';
+const svColumn=n=>{let a='';for(;n>0;n=Math.floor((n-1)/26))a=String.fromCharCode(65+(n-1)%26)+a;return a};
+const svLineCount=(t,w)=>String(t??'').split('\n').reduce((n,l)=>n+Math.max(1,Math.ceil(l.length/w)),0);
+function perPage(r,i,cd=cdet()){
+ const x=svExportInfo(r,cd),c={A3:'No : '+(i+1),R3:'Date : '+x.date,A8:'نام دوره: '+x.title,L8:'کد دوره: '+x.code,A9:'نام مربی: '+x.instructor,A10:'نام واحد: '+x.unit,A28:'نام و نام خانوادگی پرسنل: '+x.person,A29:'تاریخ و امضاء : '+x.date};
+ if(x.org==='in'||/داخل/.test(x.org))c.N9='☑';
+ if(x.org==='out'||/خارج/.test(x.org))c.S9='☑';
+ Q.forEach((_,k)=>{const v=surveyNumber(r,k);if(v===0)c['B'+(13+k)]=Q[k]+' (امتیاز صفر)';else if(v!==null)c[colS(v)+(13+k)]='✔'});
+ if(String(r.c1||'').trim())c.B26='پیشنهادات و انتقادات شما برای بهبود کیفیت دوره های آموزشی آتی چیست؟\n'+r.c1;
+ if(String(r.c2||'').trim())c.B27='آیا موضوع دیگری مد نظر شما بوده است که در سوالات گنجانده نشده است ، در صورت نیاز توضیح دهید.\n'+r.c2;
+ return{n:x.person||'پاسخ',c};
+}
+// Modify only the known cells in the original OOXML template. Keep logo, merges,
+// borders, fonts, form code, printer setup, and the original question wording.
+function fillSurveyTemplate(xml,cells,selected){
+ let sh=xml.replace(/ tabSelected="1"/,'').replace(/ view="pageBreakPreview"/,'').replace(/ zoomScale="\d+"/,' zoomScale="75"').replace(/ xr:uid="[^"]*"/,'');
+ if(selected)sh=sh.replace('<sheetView ','<sheetView tabSelected="1" ');
+ const heights={};
+ for(const [a,v] of Object.entries(cells)){
+  const re=new RegExp('<c\\b(?=[^>]*\\br="'+a+'")([^>]*?)(?:\\s*\\/>|>([\\s\\S]*?)<\\/c>)');
+  if(!re.test(sh))throw new Error('company-template-cell:'+a);
+  sh=sh.replace(re,(_,attrs)=>'<c'+attrs.replace(/\s+t="[^"]*"/g,'')+' t="inlineStr"><is><t xml:space="preserve">'+sx(svExcelText(v))+'</t></is></c>');
+  if(['B26','B27','A8','L8','A9','A10','A28','A29'].includes(a)){const row=+a.match(/\d+/)[0],w=a==='B26'||a==='B27'?90:a==='A10'?85:42;heights[row]=Math.max(heights[row]||0,svLineCount(v,w)*25+7)}
+ }
+ for(const [r,h] of Object.entries(heights))sh=sh.replace(new RegExp('<row\\b(?=[^>]*\\br="'+r+'")[^>]*>'),tag=>tag.replace(/\bht="([\d.]+)"/,(_,old)=>'ht="'+Math.min(409,Math.max(+old,h))+'"'));
+ return sh;
+}
+async function buildSurveyForms(cd,L){
+ await needZip();const z=await JSZip.loadAsync(TPL.per,{base64:true}),rd=p=>z.file(p).async('string');
+ const [original,rels,draw,drawR,wb0,wr0,ct0,styles0,app0]=await Promise.all(['xl/worksheets/sheet1.xml','xl/worksheets/_rels/sheet1.xml.rels','xl/drawings/drawing1.xml','xl/drawings/_rels/drawing1.xml.rels','xl/workbook.xml','xl/_rels/workbook.xml.rels','[Content_Types].xml','xl/styles.xml','docProps/app.xml'].map(rd));
+ // Keep styles unchanged except allowing long values in the precise fields that are filled.
+ const styles=styles0.replace(/<cellXfs\b[^>]*>[\s\S]*?<\/cellXfs>/,part=>{let i=-1;return part.replace(/<xf\b[^>]*?(?:\/>|>[\s\S]*?<\/xf>)/g,x=>{i++;if(![12,30,45,46,70].includes(i))return x;return x.replace(/<alignment\b([^>]*?)\/>/,(m,a)=>'<alignment'+a.replace(/\s+wrapText="[^"]*"/,'')+' wrapText="1"/>')})});
+ z.file('xl/styles.xml',styles);
+ let sheets='',names='',relsAdd='',ctAdd='',used=new Set(),tabNames=[];
+ L.forEach((r,i)=>{
+  const pg=perPage(r,i,cd),n=i+1,base=String(pg.n).replace(/[:*?\/\\\[\]]/g,' ').replace(/^'+|'+$/g,'').trim().slice(0,31)||'پاسخ';
+  let nm=base,j=2;while(used.has(nm.toLowerCase())){const end=' '+j++;nm=base.slice(0,31-end.length)+end}used.add(nm.toLowerCase());tabNames.push(nm);
+  z.file('xl/worksheets/sheet'+n+'.xml',fillSurveyTemplate(original,pg.c,i===0));
+  z.file('xl/worksheets/_rels/sheet'+n+'.xml.rels',rels.replace('Target="../drawings/drawing1.xml"','Target="../drawings/drawing'+n+'.xml"'));
+  if(n>1){z.file('xl/drawings/drawing'+n+'.xml',draw);z.file('xl/drawings/_rels/drawing'+n+'.xml.rels',drawR);ctAdd+='<Override PartName="/xl/drawings/drawing'+n+'.xml" ContentType="application/vnd.openxmlformats-officedocument.drawing+xml"/>'}
+  sheets+='<sheet name="'+sx(nm)+'" sheetId="'+n+'" r:id="rIdS'+n+'"/>';
+  names+='<definedName name="_xlnm.Print_Area" localSheetId="'+i+'">'+sx("'"+nm.replace(/'/g,"''")+"'!$A$1:$U$30")+'</definedName>';
+  relsAdd+='<Relationship Id="rIdS'+n+'" Type="'+svRelBase+'worksheet" Target="worksheets/sheet'+n+'.xml"/>';
+  ctAdd+='<Override PartName="/xl/worksheets/sheet'+n+'.xml" ContentType="'+svSheetType+'"/>';
+ });
+ const wb=wb0.replace(/<sheets>[\s\S]*?<\/sheets>/,'<sheets>'+sheets+'</sheets>').replace(/<definedNames>[\s\S]*?<\/definedNames>/,'<definedNames>'+names+'</definedNames>').replace(/<calcPr\b[^>]*\/>/,'<calcPr calcId="144525" calcMode="autoNoTable" iterate="1" iterateCount="100" iterateDelta="0.001"/>');
+ z.file('xl/workbook.xml',wb);
+ z.file('xl/_rels/workbook.xml.rels',wr0.replace(/<Relationship\b[^>]*relationships\/worksheet"[^>]*\/>/g,'').replace('</Relationships>',relsAdd+'</Relationships>'));
+ z.file('[Content_Types].xml',ct0.replace(/<Override PartName="\/xl\/worksheets\/sheet1.xml"[^>]*\/>/,'').replace('</Types>',ctAdd+'</Types>'));
+ z.file('docProps/app.xml',app0.replace(/<HeadingPairs>[\s\S]*?<\/HeadingPairs>/,'<HeadingPairs><vt:vector size="4" baseType="variant"><vt:variant><vt:lpstr>Worksheets</vt:lpstr></vt:variant><vt:variant><vt:i4>'+L.length+'</vt:i4></vt:variant><vt:variant><vt:lpstr>Named Ranges</vt:lpstr></vt:variant><vt:variant><vt:i4>'+L.length+'</vt:i4></vt:variant></vt:vector></HeadingPairs>').replace(/<TitlesOfParts>[\s\S]*?<\/TitlesOfParts>/,'<TitlesOfParts><vt:vector size="'+L.length*2+'" baseType="lpstr">'+tabNames.map(n=>'<vt:lpstr>'+sx(n)+'</vt:lpstr>').join('')+tabNames.map(n=>'<vt:lpstr>'+sx(n+'!Print_Area')+'</vt:lpstr>').join('')+'</vt:vector></TitlesOfParts>'));
+ return z.generateAsync({type:'uint8array',compression:'DEFLATE'});
+}
+// A separate, compact, styled course-level workbook: overview, every numeric response, every comment.
+function svSummarySheet(rows,widths,opts={}){
+ const max=svColumn(widths.length),last=Math.max(...rows.map(r=>r.n),1),freeze=opts.freeze||0,left=opts.left||0;
+ const pane=freeze||left?'<pane '+(left?'xSplit="'+left+'" ':'')+(freeze?'ySplit="'+freeze+'" ':'')+'topLeftCell="'+svColumn(left+1)+(freeze+1)+'" activePane="'+(freeze&&left?'bottomRight':freeze?'bottomLeft':'topRight')+'" state="frozen"/>' :'';
+ const data=rows.map(({n,a,h,styles})=>'<row r="'+n+'" ht="'+(h||22)+'" customHeight="1">'+a.map((v,i)=>svExcelCell(svColumn(i+1)+n,v,Array.isArray(styles)?styles[i]??0:styles??4)).join('')+'</row>').join('');
+ return svXMLHeader+'<worksheet xmlns="'+svSpreadsheetNS+'"><sheetPr><pageSetUpPr fitToPage="1"/></sheetPr><dimension ref="A1:'+max+last+'"/><sheetViews><sheetView rightToLeft="1" showGridLines="0" '+(opts.active?'tabSelected="1" ':'')+'workbookViewId="0">'+pane+'</sheetView></sheetViews><sheetFormatPr defaultRowHeight="20"/><cols>'+widths.map((w,i)=>'<col min="'+(i+1)+'" max="'+(i+1)+'" width="'+w+'" customWidth="1"/>').join('')+'</cols><sheetData>'+data+'</sheetData>'+(opts.filter?'<autoFilter ref="'+opts.filter+'"/>':'')+(opts.merges?.length?'<mergeCells count="'+opts.merges.length+'">'+opts.merges.map(x=>'<mergeCell ref="'+x+'"/>').join('')+'</mergeCells>':'')+'<pageMargins left="0.25" right="0.25" top="0.25" bottom="0.25" header="0.1" footer="0.1"/><pageSetup paperSize="9" orientation="landscape" fitToWidth="1" fitToHeight="0"/></worksheet>';
+}
+const svSummaryStyles=()=>svXMLHeader+'<styleSheet xmlns="'+svSpreadsheetNS+'"><fonts count="5"><font><sz val="10"/><name val="Tahoma"/><color rgb="FF12263F"/></font><font><b/><sz val="15"/><name val="Tahoma"/><color rgb="FFFFFFFF"/></font><font><sz val="10"/><name val="Tahoma"/><color rgb="FF5B6F86"/></font><font><b/><sz val="10"/><name val="Tahoma"/><color rgb="FFFFFFFF"/></font><font><b/><sz val="11"/><name val="Tahoma"/><color rgb="FF12365A"/></font></fonts><fills count="5"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF12365A"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFF0F4F8"/><bgColor indexed="64"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE3EAF1"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="10">'+[
+ [0,0,'right',0],[1,2,'right',0],[2,0,'right',0],[3,2,'center',0],[0,0,'right',0],[0,0,'center',0],[4,4,'center',0],[0,3,'right',0],[0,3,'center',0],[4,4,'center',2]
+ ].map(([font,fill,align,num])=>'<xf numFmtId="'+num+'" fontId="'+font+'" fillId="'+fill+'" borderId="0" xfId="0" applyFont="1" applyFill="1" applyAlignment="1" '+(num?'applyNumberFormat="1"':'')+'><alignment horizontal="'+align+'" vertical="center" wrapText="1"/></xf>').join('')+'</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>';
+async function buildSurveySummary(cd,L,C){
+ await needZip();
+ const co=courses[cd.course]||{},scoreAvg=A=>A.length?+avg(A).toFixed(2):null,allScores=L.flatMap(surveyScores),commentRows=L.filter(hasSvComment);
+ const courseLine='دوره: '+cd.title+'     |     مدرس: '+(co.instructor||'—')+'     |     تاریخ جلسات: '+((co.sessions||[]).join('، ')||'—');
+ const summary=[
+  {n:1,a:[],h:8},{n:2,a:['گزارش جامع ارزیابی دوره آموزشی – ایستانوآوران نیرو'],styles:1,h:30},
+  {n:3,a:[courseLine],styles:2,h:32},{n:4,a:[],h:8},
+  {n:5,a:['افراد حاضر','',C.length,'فرم ثبت‌شده','',L.length,'میانگین از ۱۰','',scoreAvg(allScores),'فرم متنی','',commentRows.length],styles:[6,6,6,6,6,6,6,6,9,6,6,6],h:30},
+  {n:6,a:[],h:8},{n:7,a:['ردیف','شرح سؤال','میانگین از ۱۰','تعداد پاسخ',...Array.from({length:11},(_,i)=>'امتیاز '+i)],styles:3,h:35},
+  ...Q.map((q,i)=>{const vals=L.map(r=>surveyNumber(r,i)).filter(x=>x!==null),t=i%2?7:4,n=i%2?8:5;return {n:8+i,a:[i+1,q,scoreAvg(vals),vals.length,...Array.from({length:11},(_,j)=>vals.filter(x=>x===j).length)],styles:[n,t,n,n,...Array(11).fill(n)],h:32}})
+ ];
+ const rr=[{n:1,a:[],h:8},{n:2,a:['پاسخ‌های ثبت‌شده کارکنان – '+cd.title],styles:1,h:30},{n:3,a:['امتیازها از ۰ تا ۱۰؛ فقط کارکنان دارای حضور ثبت‌شده؛ شامل همه واحدها'],styles:2,h:25},{n:4,a:[],h:8},{n:5,a:['نام و نام خانوادگی','واحد','کد دوره گروه','تاریخ ثبت',...Q.map((_,i)=>'سؤال '+(i+1)),'میانگین','پیشنهادات و انتقادات','توضیحات تکمیلی'],styles:3,h:34}];
+ L.forEach((r,i)=>{const info=svExportInfo(r,cd),t=i%2?7:4,n=i%2?8:5;rr.push({n:6+i,a:[info.person,info.unit,info.code,info.date,...Q.map((_,j)=>surveyNumber(r,j)),scoreAvg(surveyScores(r)),r.c1||'',r.c2||''],styles:[t,t,t,t,...Array(14).fill(n),t,t],h:Math.min(409,Math.max(23,svLineCount(r.c1,45)*15+5,svLineCount(r.c2,45)*15+5))})});
+ const cr=[{n:1,a:[],h:8},{n:2,a:['پیشنهادات و انتقادات – '+cd.title],styles:1,h:30},{n:3,a:['فقط فرم‌هایی که حداقل یک پاسخ متنی دارند.'],styles:2,h:24},{n:4,a:[],h:8},{n:5,a:['نام و نام خانوادگی','واحد','تاریخ ثبت','پیشنهادات و انتقادات','توضیحات تکمیلی'],styles:3,h:32}];
+ commentRows.forEach((r,i)=>{const x=svExportInfo(r,cd),t=i%2?7:4;cr.push({n:6+i,a:[x.person,x.unit,x.date,r.c1||'',r.c2||''],styles:t,h:Math.min(409,Math.max(24,svLineCount(r.c1,60)*15+5,svLineCount(r.c2,60)*15+5))})});
+ if(!commentRows.length)cr.push({n:6,a:['نظر متنی ثبت نشده است.'],styles:2,h:26});
+ const list=[
+  ['خلاصه دوره',svSummarySheet(summary,[19,63,14,17,9,9,14,9,9,14,9,9,9,9,9],{active:true,merges:['A2:O2','A3:O3','A5:B5','D5:E5','G5:H5','J5:K5']})],
+  ['پاسخ‌های کارکنان',svSummarySheet(rr,[28,25,17,14,...Array(13).fill(10),13,54,54],{freeze:5,left:2,filter:'A5:T'+(L.length+5),merges:['A2:T2','A3:T3']})],
+  ['پیشنهادات',svSummarySheet(cr,[28,25,15,64,64],{freeze:5,filter:commentRows.length?'A5:E'+(commentRows.length+5):'',merges:['A2:E2','A3:E3',...(!commentRows.length?['A6:E6']:[])]})]
+ ];
+ const z=new JSZip();
+ z.file('[Content_Types].xml',svXMLHeader+'<Types xmlns="'+svContentNS+'"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>'+list.map((_,i)=>'<Override PartName="/xl/worksheets/sheet'+(i+1)+'.xml" ContentType="'+svSheetType+'"/>').join('')+'</Types>');
+ z.file('_rels/.rels',svXMLHeader+'<Relationships xmlns="'+svPackageRel+'"><Relationship Id="rId1" Type="'+svRelBase+'officeDocument" Target="xl/workbook.xml"/></Relationships>');
+ z.file('xl/workbook.xml',svXMLHeader+'<workbook xmlns="'+svSpreadsheetNS+'" xmlns:r="'+svRelBase.slice(0,-1)+'"><bookViews><workbookView activeTab="0"/></bookViews><sheets>'+list.map(([name],i)=>'<sheet name="'+sx(name)+'" sheetId="'+(i+1)+'" r:id="rId'+(i+1)+'"/>').join('')+'</sheets><calcPr calcId="144525" calcMode="autoNoTable" iterate="1" iterateCount="100" iterateDelta="0.001"/></workbook>');
+ z.file('xl/_rels/workbook.xml.rels',svXMLHeader+'<Relationships xmlns="'+svPackageRel+'">'+list.map((_,i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+svRelBase+'worksheet" Target="worksheets/sheet'+(i+1)+'.xml"/>').join('')+'<Relationship Id="rIdStyles" Type="'+svRelBase+'styles" Target="styles.xml"/></Relationships>');
+ z.file('xl/styles.xml',svSummaryStyles());list.forEach(([,xml],i)=>z.file('xl/worksheets/sheet'+(i+1)+'.xml',xml));
+ return z.generateAsync({type:'uint8array',compression:'DEFLATE'});
+}
+
 const uniq=(L,f)=>{const m={};L.forEach(o=>(m[f(o)]=m[f(o)]||[]).push(o));return Object.entries(m)};
 async function xnew(a,b){
  const ok=['exT','exo','exsub','exnext','exsave','exedit','excan','extog','exdelx','exms','exrd','dvcode','devrf','devgo','dvap','dvrm','impc','evdone','evedit','evu','evm','evx','stab','pedu','ctab','cmode','cgal','cedit','uedit','udel','prest','pdel','uadd','xu','xa','xp','xcu','xca','xheld','xiev','xiev1','xev','xevp','xsvf'];if(!ok.includes(a))return false;
@@ -2938,7 +3333,7 @@ async function xnew(a,b){
   else if(a==='xca'){await dlf('لیست دوره‌های مورد نیاز - همه واحدها.xlsx',await buildBook('need',cat.flatMap(u=>listPages(u.name,u.items.map(i=>[i.c,i.t])))))}
   else if(a==='xheld'){const L=Object.entries(courses).filter(([k])=>held(k)).map(([k,c])=>[c.code||'',c.title||'',(c.sessions||[]).length?fa((c.sessions||[]).length)+' جلسه':'',c.instructor||'','']);if(!L.length)msg='دوره برگزارشده‌ای نیست.';else await dlf('لیست دوره‌های برگزار شده.xlsx',await buildBook('held',listPages('همه واحدها',L)))}
   else if(a==='xiev'||a==='xiev1'){const L=Object.entries(ievs).map(([id,x])=>({...x,id})).filter(x=>a==='xiev1'?x.id===b.dataset.id:(!ivF||x.course===ivF)).sort((x,y)=>(x.at||0)-(y.at||0));if(!L.length)msg='ارزیابی‌ای برای خروجی نیست.';else await dlf('ارزیابی دوره توسط استاد'+(a==='xiev1'?' - '+(L[0].ctitle||''):'')+'.xlsx',await buildBook('ins',L.map(insPage)))}
-  else if(a==='xsvf'){if(!sv.length)msg='نظرسنجی‌ای ثبت نشده است.';else await dlf('فرم ارزیابی دوره توسط پرسنل.xlsx',await buildBook('per',sv.map(perPage)))}
+  else if(a==='xsvf'){if(!admin||KIOSK)return true;const cd=cdet(),L=rowsForSurvey(cd);if(!L.length)msg='هنوز پاسخی از افراد حاضر این دوره ثبت نشده است.';else await dlf('فرم‌های شرکت - '+cd.title+'.xlsx',await buildSurveyForms(cd,L))}
   else if(a==='xev'||a==='xevp'){
    const N=EV.unitNames||UNN,T=EV.titles||{},sel=(document.getElementById('ev_u')||{}).value||'',sep=!!(document.getElementById('ev_s')||{}).checked;
    if(a==='xevp'){const p=EV.people[+(document.getElementById('ev_p')||{}).value];if(!p){msg='یک نفر را انتخاب کنید.';return true}await dlf('ارزیابی اولیه - '+p.name+'.xlsx',await buildBook('eval',evPages(p,N,T)))}
@@ -3083,7 +3478,7 @@ function evx(){
  });
  return wb;
 }
-function render(f){render0(f);layPost()}
+function render(f){render0(f);layPost();if(TP)loadTeacher()}
 
 const ICO=(v,s)=>{const e=document.querySelector('.side [data-v="'+v+'"] svg');return e?e.outerHTML.replace('class="ic"','style="width:'+s+'px;height:'+s+'px"'):''};
 const NT=v=>{const e=document.querySelector('.side [data-v="'+v+'"] .t');return e?e.textContent:''};
@@ -3116,18 +3511,88 @@ ms.innerHTML='<div class="sh">'+V.filter(v=>v!=='dash').map(v=>`<a href="#${v}">
 ms.addEventListener('click',e=>{if(e.target===ms||e.target.closest('a'))ms.classList.remove('open')});
 document.addEventListener('click',e=>{if(e.target.closest('[data-a="more"]'))ms.classList.add('open')})}
 initBB();
-function render0(f){const a=document.activeElement,dirty=[...$m.querySelectorAll('input:not([type=file]),textarea')].some(x=>x.value.trim()&&x.value!==x.defaultValue);if(!f&&((a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)&&a.type!=='file'&&$m.contains(a))||dirty)){pendR=true;return}pendR=false;
-const keep={};$m.querySelectorAll('input[id],textarea[id],select[id]').forEach(x=>{if(x.type!=='file')keep[x.id]=x.value});const v=view();document.querySelectorAll('.nav').forEach(x=>x.classList.toggle('on',x.dataset.v===v));$m.innerHTML=({dash,courses:coursesV,catalog:catV,ev:evalV,gallery:galV,res:resV,att:attv,survey:sur,req:reqV,iev:ievV,staff:staffV,imgs:imgsV,people:peo,lib:libv,exam:examV})[v]()+(lb?`<div data-a="lbc" style="position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="${blobUrl(lb)}" alt="" style="max-width:100%;max-height:100%;object-fit:contain"><button data-a="lbc" style="position:absolute;top:calc(14px + env(safe-area-inset-top,0px));inset-inline-end:14px;background:#fff;color:#000;border:0">بستن</button></div>`:'');Object.entries(keep).forEach(([id,v2])=>{const x=document.getElementById(id);if(x&&v2)x.value=v2})}
+function render0(f){const a=document.activeElement,dirty=[...$m.querySelectorAll('input:not([type=file]),textarea')].some(x=>x.id!=='ksr'&&x.value.trim()&&x.value!==x.defaultValue);if(!f&&((a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)&&a.type!=='file'&&$m.contains(a))||dirty)){pendR=true;return}pendR=false;
+const keep={};$m.querySelectorAll('input[id],textarea[id],select[id]').forEach(x=>{if(x.type!=='file'&&!/^(sv_1[45]|qs_[d12]|ksr)$/.test(x.id))keep[x.id]=x.value});const v=view();document.querySelectorAll('.nav').forEach(x=>x.classList.toggle('on',x.dataset.v===v));$m.innerHTML=({dash,courses:coursesV,catalog:catV,ev:evalV,gallery:galV,res:resV,att:attv,survey:sur,req:reqV,iev:ievV,staff:staffV,imgs:imgsV,people:peo,lib:libv,exam:examV})[v]()+(lb?`<div data-a="lbc" style="position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box"><img src="${blobUrl(lb)}" alt="" style="max-width:100%;max-height:100%;object-fit:contain"><button data-a="lbc" style="position:absolute;top:calc(14px + env(safe-area-inset-top,0px));inset-inline-end:14px;background:#fff;color:#000;border:0">بستن</button></div>`:'');Object.entries(keep).forEach(([id,v2])=>{const x=document.getElementById(id);if(x&&v2)x.value=v2})}
 const val=id=>(document.getElementById(id)||{value:''}).value.trim(),lines=t=>t.split('\n').map(x=>x.trim()).filter(Boolean);
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b||/^(SELECT|INPUT|TEXTAREA|OPTION)$/.test(b.tagName)||/^(SELECT|INPUT|TEXTAREA|OPTION)$/.test(e.target.tagName))return;const a=b.dataset.a;msg='';msgI='';
-try{if(a==='t')marks.v[+b.dataset.i]^=1;else if(a==='a')ans[+b.dataset.i]=+b.dataset.v;else if(a==='again'){done=false;ans=Array(13).fill(0)}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-a]');if(!b||/^(SELECT|INPUT|TEXTAREA|OPTION)$/.test(b.tagName)||/^(SELECT|INPUT|TEXTAREA|OPTION)$/.test(e.target.tagName))return;const a=b.dataset.a;if(svBusy&&view()==='survey')return;msg='';msgI='';
+try{if(a==='t')marks.v[+b.dataset.i]^=1;else if(a==='a')ans[+b.dataset.i]=+b.dataset.v;else if(a==='again'){done=false;ans=Array(13).fill(null)}
 else if(a==='save'){await db.doc('attendance/'+marks.id).set({course:cid,group:sg,session:+ss,marks:marks.v,at:Date.now()});msg='ذخیره شد.'}
-else if(a==='send'){const cd=cdet(),o=roster().find(x=>x.n===spn&&x.u===sgrp);if(o&&didSv(o,cd)&&(!admin||KIOSK))msg='برای این نفر در این دوره قبلاً نظر ثبت شده است.';else{await db.collection('surveys').add({course:cd.course,ccode:cd.ccode,ctitle:cd.title,group:sgrp,person:spn,scores:ans.slice(),c1:val('sv_14').trim(),c2:val('sv_15').trim(),at:Date.now()});msg='نظر '+spn+' ثبت شد.';spn='';ans=Array(13).fill(0);if(KIOSK)setTimeout(()=>{const x=document.getElementById('kban');if(x)x.remove();msg=''},5000)}}
-else if(a==='sp'){spn=b.dataset.n;if(KIOSK&&b.dataset.u!=null)sgrp=b.dataset.u;ans=Array(13).fill(0);msg=''}
-else if(a==='kstart'){const cd=cdet(),C0=window.GH_CONFIG||{},base=location.protocol==='file:'&&C0.owner?'https://'+C0.owner+'.github.io/'+C0.repo+'/':location.origin+location.pathname;location.href=base+'?sv='+encodeURIComponent(cd.key);return}
-else if(a==='qlink'){const cd=cdet(),C0=window.GH_CONFIG||{},base=location.protocol==='file:'&&C0.owner?'https://'+C0.owner+'.github.io/'+C0.repo+'/':location.origin+location.pathname,l=base+'?sv='+encodeURIComponent(cd.key);try{await navigator.clipboard.writeText(l);msg='لینک کپی شد.'}catch(x){msg='کپی نشد؛ لینک را دستی انتخاب کنید.'}}
-else if(a==='qsend'){setTimeout(()=>{const x=document.getElementById('qs_d');if(x)x.focus()},80);const cd=cdet(),L=crewOf(cd),o=L.find(x=>x.n===qsel),raw=(document.getElementById('qs_d')||{value:''}).value,sc=parseSc(raw);qsv=raw;if(!o)msg='نفری انتخاب نشده است.';else if(didSv(o,cd))msg='برای '+o.n+' قبلاً ثبت شده است؛ نفر دیگری را انتخاب کنید.';else if(!(sc.length===13&&sc.every(x=>Number.isInteger(x)&&x>=1&&x<=10)))msg='باید دقیقاً ۱۳ عدد بین ۱ تا ۱۰ باشد (الان '+fa(sc.length)+' مورد). اگر بدون فاصله می‌نویسید، ۱۰ را با ۰ بنویسید.';else{await db.collection('surveys').add({course:cd.course,ccode:cd.ccode,ctitle:cd.title,group:o.u,person:o.n,scores:sc,c1:val('qs_1'),c2:val('qs_2'),at:Date.now()});qsv='';const rm=L.filter(x=>x.n!==o.n&&!didSv(x,cd)),nx=rm.find(x=>L.indexOf(x)>L.indexOf(o))||rm[0];if(nx)qsel=nx.n;msg='✓ '+o.n+' ثبت شد'+(nx?'':' · همه ثبت شدند')}}
-else if(a==='sback'){spn='';ans=Array(13).fill(0)}
+else if(await teacherClick(a,b)){}
+else if(a==='demoStart'&&admin&&!KIOSK){phoneDemo=true;svSearch='';svDone='';resetSvForm();window.scrollTo(0,0)}
+else if(a==='demoEnd'&&phoneDemo){phoneDemo=false;svDone='';svSearch='';resetSvForm()}
+else if(a==='send'&&phoneDemo){svDone='کاربر آزمایشی';resetSvForm();window.scrollTo(0,0)}
+else if(a==='send'){
+ const cd=cdet(),o=svPerson&&crewOf(cd).find(p=>p.sid===svPerson.sid||surveyPerson({personId:svPerson.id,person:svPerson.n,group:svPerson.u},p)),old=svEditId?rowsForSurvey(cd).find(r=>r.id===svEditId):null;
+ if(!o){msg='برای این فرد حضور ثبت‌شده‌ای در دوره وجود ندارد.';resetSvForm()}else if(!ans.every(x=>validScore(x)))msg='لطفاً به همه ۱۳ سؤال امتیاز بدهید.';
+ else if(!svEditId&&!svKnownOpen(cd))msg='ثبت پاسخ جدید در حال حاضر امکان‌پذیر نیست.';
+ else if(svEditId&&(!admin||KIOSK||!old))msg='امکان ویرایش این پاسخ وجود ندارد.';
+ else if(!svEditId&&didSv(o,cd)){msg='برای این نفر در این دوره قبلاً نظر ثبت شده است.';resetSvForm()}
+ else{
+   svDraft=[val('sv_14'),val('sv_15')];svBusy=true;b.disabled=true;b.textContent='در حال ثبت…';
+   try{
+     if(old){const {id,_attendee,...record}=old;await db.saveSurvey(id,{...record,scores:ans.slice(),c1:svDraft[0],c2:svDraft[1],editedAt:Date.now()},true)}
+     else{const id=await surveyId(o,cd);await db.saveSurvey(id,svPayload(cd,o,ans,svDraft),false);rememberSv(o,cd)}
+     msg=old?'تغییرات پاسخ '+o.n+' ذخیره شد.':'نظر '+o.n+' ثبت شد.';if(KIOSK||!admin&&usePhone())svDone=o.n;else svMode=svReturn;resetSvForm();resetQuickSv();window.scrollTo(0,0);
+   }catch(e){if(e.message==='survey-exists'){rememberSv(o,cd);msg='برای این نفر در این دوره قبلاً نظر ثبت شده است.';resetSvForm()}else throw e}
+   finally{svBusy=false}
+ }
+}
+else if(a==='sp'){
+ const cd=cdet(),o=phoneDemo?{sid:'sample',n:'کاربر آزمایشی',u:''}:crewOf(cd).find(p=>p.sid===b.dataset.sid);
+ if(!o)msg='این فرد در دوره حضور ثبت‌شده ندارد.';
+ else if(!svKnownOpen(cd))msg='نظرسنجی این دوره بسته است یا وضعیت آن نامشخص است.';
+ else if(didSv(o,cd))msg='این نظر قبلاً ثبت شده است.';
+ else{resetSvForm();svDone='';svPerson=o;spn=o.n;svReturn='people';msg='';window.scrollTo(0,0)}
+}
+else if(a==='kscore'&&usePhone()&&svPerson&&svKnownOpen(cdet())){
+ const i=Number(b.dataset.i),v=Number(b.dataset.v);
+ if(i===ksStep&&i>=0&&i<Q.length&&validScore(v)){ans[i]=v;ksStep=ksReview?Q.length:i+1;ksReview=false;window.scrollTo(0,0)}
+}
+else if(a==='kprev'&&usePhone()&&svPerson){ksStep=ksReview?Q.length:Math.max(0,ksStep-1);ksReview=false;window.scrollTo(0,0)}
+else if(a==='knext'&&usePhone()&&svPerson&&validScore(ans[ksStep])){ksStep=ksReview?Q.length:Math.min(Q.length,ksStep+1);ksReview=false;window.scrollTo(0,0)}
+else if(a==='kedit'&&usePhone()&&svPerson&&ksStep===Q.length){const i=Number(b.dataset.i);if(Number.isInteger(i)&&i>=0&&i<Q.length){ksReview=true;ksStep=i;window.scrollTo(0,0)}}
+else if(a==='svstatecheck'){await syncSvState(cdet(),true)}
+else if(a==='svtoggle'&&admin&&!KIOSK){
+ const cd=cdet(),state=svStatus(cd);if(!state.ready||state.error){msg='ابتدا وضعیت نظرسنجی را بررسی کنید.'}
+ else{const close=b.dataset.v==='close',remaining=Math.max(0,crewOf(cd).length-rowsForSurvey(cd).length);
+  if(close===state.closed){msg='وضعیت نظرسنجی تغییری نکرده است.'}
+  else if(confirm(close?'آیا نظرسنجی این دوره بسته شود؟ '+fa(remaining)+' نفر هنوز نظر نداده‌اند. پاسخ‌های قبلی محفوظ می‌مانند.':'نظرسنجی این دوره دوباره برای ثبت پاسخ باز شود؟')){
+   svBusy=true;b.disabled=true;b.textContent='در حال تغییر وضعیت…';
+   try{const x=await db.setSurveyState(cd.course,close);cacheSvState(cd.course,x);msg=close?'نظرسنجی دوره بسته شد. پاسخ‌های قبلی محفوظ‌اند.':'نظرسنجی دوره دوباره باز شد.';if(close&&window.__inbox)try{await __inbox.merge()}catch(e){}}
+   finally{svBusy=false}
+  }
+ }
+}
+else if(a==='svedit'&&admin&&!KIOSK){
+ const r=rowsForSurvey(cdet()).find(x=>x.id===b.dataset.id);
+ if(!r)msg='پاسخ ثبت‌شده یافت نشد.';
+ else{resetSvForm();svReturn=svMode;svEditId=r.id;spn=r.person||'بدون نام';svPerson=r._attendee;ans=Q.map((_,i)=>surveyNumber(r,i));svDraft=[String(r.c1||''),String(r.c2||'')];window.scrollTo(0,0)}
+}
+else if(a==='svmode'&&admin&&!KIOSK){
+ const dest=b.dataset.v;if(['people','quick','qr','results'].includes(dest)){
+  const transfer=dest==='quick'&&svPerson&&!svEditId&&!didSv(svPerson,cdet())?{o:svPerson.sid,a:ans.slice(),d:svDraft.slice()}:null;
+  resetSvForm();svDone='';svMode=dest;svReturn=dest;
+  if(transfer){if(svUnit&&!crewOf(cdet()).some(o=>o.sid===transfer.o&&o.u===svUnit))svUnit='';resetQuickSv();qsel=transfer.o;qsv=transfer.a.every(validScore)?transfer.a.join(' '):'';qsDraft=transfer.d}
+  window.scrollTo(0,0)
+ }
+}
+else if(a==='svnext'){svDone='';svSearch='';resetSvForm()}
+else if(a==='svrefresh'&&admin&&!KIOSK){await syncSvState(cdet(),true);const n=window.__inbox?await __inbox.merge():0;msg=fa(n)+' مورد جدید دریافت شد.'}
+else if(a==='kstart'){const cd=cdet();if(!svKnownOpen(cd)){msg='نظرسنجی فعال نیست.'}else{const C0=window.GH_CONFIG||{},base=location.protocol==='file:'&&C0.owner?'https://'+C0.owner+'.github.io/'+C0.repo+'/':location.origin+location.pathname;location.href=base+'?sv='+encodeURIComponent(cd.key)+'&rev=4';return}}
+else if(a==='qlink'){const cd=cdet(),C0=window.GH_CONFIG||{},base=location.protocol==='file:'&&C0.owner?'https://'+C0.owner+'.github.io/'+C0.repo+'/':location.origin+location.pathname,l=base+'?sv='+encodeURIComponent(cd.key)+'&rev=4';try{await navigator.clipboard.writeText(l);msg='لینک کپی شد.'}catch(x){msg='کپی نشد؛ لینک را دستی انتخاب کنید.'}}
+else if(a==='qsend'&&admin&&!KIOSK){
+ const cd=cdet(),L=crewOf(cd).filter(x=>!svUnit||x.u===svUnit),o=L.find(x=>x.sid===qsel),raw=(document.getElementById('qs_d')||{value:''}).value,sc=parseSc(raw);qsv=raw;qsDraft=[val('qs_1'),val('qs_2')];
+ if(!svKnownOpen(cd))msg='ثبت پاسخ جدید امکان‌پذیر نیست.';
+ else if(!o)msg='نفری انتخاب نشده است.';
+ else if(didSv(o,cd))msg='برای '+o.n+' قبلاً ثبت شده است؛ از گزینه ویرایش استفاده کنید.';
+ else if(!(sc.length===13&&sc.every(x=>validScore(x))))msg='باید دقیقاً ۱۳ عدد بین ۰ تا ۱۰ باشد (الان '+fa(sc.length)+' مورد). اگر بدون فاصله می‌نویسید، ۱۰ را با ۰ بنویسید.';
+ else{svBusy=true;b.disabled=true;b.textContent='در حال ثبت…';try{
+   await db.saveSurvey(await surveyId(o,cd),svPayload(cd,o,sc,qsDraft),false);
+   rememberSv(o,cd);const rem=L.filter(x=>x.sid!==o.sid&&!didSv(x,cd)),nx=rem.find(x=>L.indexOf(x)>L.indexOf(o))||rem[0];resetQuickSv();if(nx)qsel=nx.sid;msg='✓ '+o.n+' ثبت شد'+(nx?'':' · همه ثبت شدند');
+ }catch(e){if(e.message==='survey-exists')msg='این نفر قبلاً از طریق فرم آنلاین ثبت کرده است. نظرات جدید را دریافت کنید.';else throw e}finally{svBusy=false}}
+ setTimeout(()=>{const x=document.getElementById('qs_d');if(x)x.focus()},80);
+}
+else if(a==='sback'){if(!usePhone()||!svPerson||(!ans.some(validScore)&&!svDraft.some(t=>t.trim()))||confirm('از پرسشنامه خارج شوید؟ پاسخ‌های ثبت‌نشده پاک می‌شوند.')){resetSvForm();svDone='';svMode=svReturn;window.scrollTo(0,0)}}
 else if(a==='del'){const k=b.dataset.k,id=b.dataset.id;if(pend===k+id){if(k==='cdel'){const [uid,c]=id.split('|'),{id:_,...r}=cat.find(x=>x.id===uid);await db.doc('catalog/'+uid).set({...r,items:r.items.filter(i=>i.c!==c)})}else if(k==='people')await savePerson(id,{removed:true,removedAt:Date.now()});else await db.doc(k+'/'+id).delete();pend=''}else pend=k+id}
 else if(a==='cadd'){const t=val('c_t'),u=cat.find(x=>x.id===cu)||cat[0];if(!t)msg='عنوان را وارد کنید.';else{const used=new Set(u.items.map(i=>i.c));let n=1,code;do{code=u.prefix+'-'+String(n).padStart(3,'0');n++}while(used.has(code));const {id:_,...r}=u;await db.doc('catalog/'+u.id).set({...r,items:[...r.items,{c:code,t}].sort((x,y)=>x.c.localeCompare(y.c))});msg='افزوده شد.';document.getElementById('c_t').value=''}}
 else if(a==='addc'){const groups={};[1,2,3].forEach(i=>{const m=lines(val('g'+i+'m')),n=val('g'+i+'n');if(n&&m.length)groups['g'+i]={name:n,members:m,code:val('g'+i+'c'),unit:(document.getElementById('g'+i+'n')||{dataset:{}}).dataset.unit||''}});
@@ -3143,7 +3608,8 @@ else if(a==='xp'){const o=roster()[+b.dataset.k];await xout(mkb([[o.n,rows([o])]
 else if(a==='xcu'){const u=cat.find(x=>x.id===cu)||cat[0];await xout(mkx([[u.name,['کد','عنوان دوره','وضعیت'],u.items.map(i=>[i.c,i.t,doneI(i,u.id)?'برگزار شد':'در انتظار'])]]),'دوره‌های مورد نیاز - '+u.name)}
 else if(a==='xev'){await xout(evx(),'ارزیابی اولیه نیروها')}else if(a==='xca'){await xout(mkx(cat.map(u=>[u.name,['کد','عنوان دوره','وضعیت'],u.items.map(i=>[i.c,i.t,doneI(i,u.id)?'برگزار شد':'در انتظار'])])),'دوره‌های مورد نیاز - همه واحدها')}
 else if(a==='xat'){const c=C(),ss2=sess(c);await xout(mkx(Object.keys(c.groups).map(k=>{const g=c.groups[k];return [g.name,['ردیف','نام و نام خانوادگی',...ss2.map((d,i)=>'جلسه '+(i+1)+' - '+d),'تعداد حضور'],g.members.map((n,i)=>{if(hid(g,n,k))return null;const ms=ss2.map((_,j)=>{const x=att[cid+'_'+k+'_'+(j+1)];return x?(x.marks[i]?'✔':'✘'):''});return [i+1,n,...ms,ms.filter(v=>v==='✔').length]}).filter(Boolean)]})),'حضور و غیاب - '+c.title)}
-else if(a==='xsv'){const q=Q,labs=[...new Set(sv.map(slab))],av=a2=>a2.length?+(a2.reduce((x,y)=>x+y,0)/a2.length).toFixed(2):'';await xout(mkx([['خلاصه',['سؤال','میانگین کل',...labs],q.map((t,i)=>[t,av(sv.map(r=>r.scores[i]).filter(Boolean)),...labs.map(l=>av(sv.filter(r=>slab(r)===l).map(r=>r.scores[i]).filter(Boolean)))])],['پاسخ‌ها',['دوره','واحد','نام',...q.map((_,i)=>'سؤال '+(i+1)),'میانگین'],sv.map(r=>[r.ctitle||cnm(r.course),slab(r),r.person||'',...r.scores,av(r.scores)])]]),'نتایج نظرسنجی')}
+else if(a==='xsvone'&&admin&&!KIOSK){const cd=cdet(),r=rowsForSurvey(cd).find(r=>r.id===b.dataset.id);if(!r)msg='پاسخ ثبت‌شده یافت نشد.';else await dlf('فرم ارزیابی - '+r.person+' - '+cd.title+'.xlsx',await buildSurveyForms(cd,[r]))}
+else if(a==='xsv'&&admin&&!KIOSK){const cd=cdet(),C=crewOf(cd),L=rowsForSurvey(cd);if(!L.length)msg='هنوز پاسخی از افراد حاضر این دوره ثبت نشده است.';else await dlf('گزارش جامع نظرسنجی - '+cd.title+'.xlsx',await buildSurveySummary(cd,L,C))}
 else if(a==='upg'||a==='upr'){const g=a==='upg',fi=document.getElementById(g?'g_f':'r_f'),fs=[...(fi&&fi.files||[])],cs=(document.getElementById(g?'g_c':'r_c')||{}).value||'',cap=val(g?'g_t':'r_t'),note=val('r_n'),link=val('r_l');
 if(!g&&!cap)msg='عنوان را وارد کنید.';else if(g&&!fs.length)msg='ابتدا عکس‌ها را انتخاب کنید.';else if(!g&&!fs.length&&!link)msg='فایل یا لینک را وارد کنید.';
 else{const as=await claude.use('assets');if(fs.length&&!as)msg='دسترسی بارگذاری فایل ندارید.';else{msg='در حال بارگذاری…';render(true);let n=0;try{for(const f of(fs.length?fs:[null])){let id='',ty='';if(f){const r=await as.upload(f);id=r.id;ty=f.type||r.contentType||''}
@@ -3170,26 +3636,32 @@ else if(a==='stlf'){const id=b.dataset.id,key='stlf'+id;if(pend===key){await sav
 else if(a==='stbk'){await savePerson(b.dataset.id,{left:false,leftAt:''});msg='فرد به مجموعه برگشت.'}
 else if(a==='addp'){if(!val('p_n'))msg='نام را وارد کنید.';else{await db.collection('people').add({name:val('p_n'),unit:val('p_u'),edu:'',items:[],order:Date.now()});msg='ثبت شد.';document.getElementById('p_n').value='';document.getElementById('p_u').value=''}}
 else if(a==='addl'){if(!val('l_t'))msg='عنوان را وارد کنید.';else{await db.collection('library').add({title:val('l_t'),link:val('l_l'),note:val('l_n'),at:Date.now()});msg='ثبت شد.';['l_t','l_l','l_n'].forEach(i=>document.getElementById(i).value='')}}}
-catch(x){const m=x&&x.message;msg=m==='xlsx'?'کتابخانه ساخت اکسل هنوز بارگذاری نشده؛ چند ثانیه بعد دوباره تلاش کنید.':m==='no-inbox'?'صندوق ورودی هنوز تنظیم نشده است؛ به مدیر اطلاع دهید.':(m&&m.startsWith('inbox-fail'))?inboxHint(m.split(':')[1]):'انجام نشد؛ دسترسی مدیر لازم است یا ارتباط قطع است.'}
+catch(x){const m=x&&x.message;if(m==='survey-closed'&&x.course&&x.state)cacheSvState(x.course,x.state);msg=m==='used-invite'?'این لینک قبلاً استفاده شده است.':m==='survey-closed'?'نظرسنجی این دوره بسته شده و پاسخ جدید پذیرفته نمی‌شود.':m==='survey-state-unavailable'?(KIOSK?'اتصال برقرار نشد. پاسخ‌های واردشده محفوظ هستند؛ لطفاً دوباره تلاش کنید.':'بررسی یا تغییر وضعیت نظرسنجی انجام نشد. اینترنت و صندوق ورودی را بررسی کنید.'):m==='xlsx'?'کتابخانه ساخت اکسل هنوز بارگذاری نشده؛ چند ثانیه بعد دوباره تلاش کنید.':m==='survey-save-failed'?'ثبت نهایی انجام نشد. پاسخ‌ها حفظ شده‌اند؛ اتصال را بررسی و دوباره تلاش کنید.':m==='survey-missing'?'پاسخ مورد نظر پیدا نشد. صفحه را تازه‌سازی کنید.':m==='no-inbox'?'صندوق ورودی هنوز تنظیم نشده است؛ به مدیر اطلاع دهید.':(m&&m.startsWith('inbox-fail'))?inboxHint(m.split(':')[1]):(a==='send'||a==='qsend')?'ثبت نهایی انجام نشد؛ اینترنت یا صندوق ورودی را بررسی کنید. پاسخ‌های واردشده حفظ شده‌اند.':'انجام نشد؛ دسترسی مدیر لازم است یا ارتباط قطع است.'}
 if(a==='sreq'&&msg&&msg.indexOf('ثبت شد')<0)alert(msg);if(/^i(save|test|merge)$/.test(a)&&msg){msgI=msg;msg=''}render(true);{const mm=document.getElementById(a==='sreq'?'q_msg':'i_msg');if(mm&&mm.scrollIntoView)mm.scrollIntoView({block:'center'})}});
-document.addEventListener('change',e=>{const a=e.target.dataset.a,v=e.target.value;if(a==='fg'){const i=e.target.dataset.g,u=cat.find(x=>x.id===v);if(u){const nm=roster().filter(o=>o.u===v&&!o.left).map(o=>o.n),t=document.getElementById('g'+i+'m'),n=document.getElementById('g'+i+'n');t.value=(t.value?t.value.trim()+'\n':'')+nm.join('\n');if(!n.value)n.value=u.name;n.dataset.unit=v}e.target.value='';return}
+function readTeacherField(e){const f=e.target.dataset.tfield;if(teacherDraft&&['unit','instructor','date',...tFields].includes(f))teacherDraft[f]=e.target.value}
+document.addEventListener('input',readTeacherField);document.addEventListener('change',readTeacherField);
+document.addEventListener('change',e=>{const a=e.target.dataset.a,v=e.target.value;if(svBusy&&view()==='survey'){render(true);return}if(a==='fg'){const i=e.target.dataset.g,u=cat.find(x=>x.id===v);if(u){const nm=roster().filter(o=>o.u===v&&!o.left).map(o=>o.n),t=document.getElementById('g'+i+'m'),n=document.getElementById('g'+i+'n');t.value=(t.value?t.value.trim()+'\n':'')+nm.join('\n');if(!n.value)n.value=u.name;n.dataset.unit=v}e.target.value='';return}
 if(a==='rst'){setReq(e.target.dataset.id,v);return}
 if(a==='cfu'){cfu=v;render(true);return}if(a==='evu'){evU=v;render(true);return}if(a==='exs'){exSel=v;exAns=[];exLast=null;exPer='';render(true);return}if(a==='exp'){exPer=v;exAns=[];exLast=null;render(true);return}if(a==='exr'){exRSel=v;render(true);return}
-if(a==='ivc'){ivC=v;render(true);return}
+if(a==='tstatus'&&admin&&!TP){const id=e.target.dataset.id;db.doc('teacherTasks/'+id).set({...teacherTasks[id],status:+v}).catch(()=>{msg='ذخیره انجام نشد.';render(true)});return}if(a==='ivc'){msg='';for(const id of ['taskText','taskOwner','taskDate']){const el=document.getElementById(id);if(el)el.value=''}ivC=v;render(true);return}
 if(a==='ivf'){ivF=v;render(true);return}
 if(a==='stu'){stU=v;render(true);const e=document.getElementById('st_u');if(e)e.value=v;return}
-if(a==='pu'){setUnit(e.target.dataset.id,e.target.dataset.n,v);return}if(a==='c'){cid=v;marks=null;ans=Array(13).fill(0);done=false;sg='';sgrp='';ss='1'}else if(a==='g'){sg=v;marks=null}else if(a==='s'){ss=v;marks=null}else if(a==='sg'){sgrp=v;spn='';ans=Array(13).fill(0);if(scs[0]==='k')scs=''}else if(a==='sc'){scs=v;spn='';ans=Array(13).fill(0)}else if(a==='qp'){qsel=v;qsv=''}else if(a==='cu')cu=v;else if(a==='pv')pv=v;else if(a==='gc')gc=v;else if(a==='rc')rc=v;else return;render(true)});
-document.addEventListener('input',e=>{if(/^q_[ntd]$/.test(e.target.id))qd[e.target.id.slice(2)]=e.target.value;if(e.target.id==='f_c'){const h=cat.flatMap(u=>u.items).find(i=>i.c===e.target.value.trim()),t=document.getElementById('f_t');if(h&&t&&!t.value)t.value=h.t}});
+if(a==='pu'){setUnit(e.target.dataset.id,e.target.dataset.n,v);return}if(a==='c'){cid=v;marks=null;ans=Array(13).fill(null);done=false;sg='';sgrp='';ss='1'}else if(a==='g'){sg=v;marks=null}else if(a==='s'){ss=v;marks=null}else if(a==='sg'){sgrp=v;resetSvForm();resetQuickSv();svDone='';msg='';if(scs[0]==='k')scs=''}else if(a==='sc'){scs=v;resetSvForm();resetQuickSv();svDone='';svReportUnit='';svUnit='';svSearch='';msg=''}else if(a==='svu'){svUnit=v;svSearch='';resetSvForm();resetQuickSv();msg=''}else if(a==='svru'){svReportUnit=v}else if(a==='qp'){resetQuickSv();qsel=v;msg=''}else if(a==='cu')cu=v;else if(a==='pv')pv=v;else if(a==='gc')gc=v;else if(a==='rc')rc=v;else return;render(true)});
+document.addEventListener('input',e=>{if(/^sv_1[45]$/.test(e.target.id))svDraft[+e.target.id.slice(-1)-4]=e.target.value;if(/^qs_[12]$/.test(e.target.id))qsDraft[+e.target.id.slice(-1)-1]=e.target.value;if(e.target.id==='qs_d')qsv=e.target.value;if(/^q_[ntd]$/.test(e.target.id))qd[e.target.id.slice(2)]=e.target.value;if(e.target.id==='f_c'){const h=cat.flatMap(u=>u.items).find(i=>i.c===e.target.value.trim()),t=document.getElementById('f_t');if(h&&t&&!t.value)t.value=h.t}});
 document.addEventListener('change',e=>{if(e.target.id==='q_u')qd.u=e.target.value});
 document.addEventListener('toggle',e=>{const n=e.target.dataset&&e.target.dataset.n;if(n){e.target.open?opn.add(n):opn.delete(n)}},true);
 document.addEventListener('focusout',()=>{if(pendR)setTimeout(()=>render(),60)});let ktap=0,ktt=0;document.addEventListener('click',e=>{if(KIOSK&&e.target.closest&&e.target.closest('#kt h1')){const t=Date.now();ktap=t-ktt<1500?ktap+1:1;ktt=t;if(ktap>=5){location.href=location.pathname+location.hash}}});
-document.addEventListener('input',e=>{if(e.target.id==='ksr'){const q=nn(e.target.value);document.querySelectorAll('[data-a="sp"]').forEach(x=>{x.style.display=nn(x.dataset.n).includes(q)?'flex':'none'})}});
+document.addEventListener('input',e=>{if(e.target.id==='ksr'){svSearch=e.target.value;const q=nn(svSearch);document.querySelectorAll('[data-sv-name]').forEach(x=>{x.style.display=nn(x.dataset.svName).includes(q)?'flex':'none'})}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&lb){lb='';render(true)}if(e.key==='Enter'&&e.target&&e.target.id==='qs_d'){e.preventDefault();const bq=document.querySelector('[data-a="qsend"]');if(bq)bq.click()}});
-window.addEventListener('hashchange',()=>{msg='';msgI='';pend='';render(true)});render();
+let teacherLoading=false;
+async function loadTeacher(){if(!TP||!db||teacherLoading||window.__dataReady===false||teacherDraft||teacherDone)return;teacherLoading=true;try{teacherDraft=await db.readTeacher(TP);teacherDraft.date=jd(Date.now());teacherStep=-1}catch{msg='لینک استاد معتبر نیست یا اتصال برقرار نشد. صفحه را دوباره بارگذاری کنید.'}render(true)}
+window.addEventListener('hashchange',()=>{if(phoneDemo){resetSvForm();phoneDemo=false;svDone=''}msg='';msgI='';pend='';render(true)});render();
+setInterval(()=>{if(!document.hidden&&db&&view()==='survey'&&cdet().course)syncSvState(cdet())},15000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&db&&view()==='survey'&&cdet().course)syncSvState(cdet(),true)});
 const sub=(path,fn)=>db.collection(path).onSnapshot(s=>{fn(s);render()},()=>{});
 (async()=>{try{const u=await claude.use('user');admin=u?await u.canEdit():false;db=await claude.use('db');if(!db){render();return}
-sub('courses',s=>{courses={};s.docs.forEach(d=>courses[d.id]=d.data())});sub('attendance',s=>{att={};s.docs.forEach(d=>att[d.id]=d.data());marks=null});sub('surveys',s=>{sv=s.docs.map(d=>d.data())});
-sub('requests',s=>{reqs={};s.docs.forEach(d=>reqs[d.id]=d.data())});sub('ievals',s=>{ievs={};s.docs.forEach(d=>ievs[d.id]=d.data())});sub('site',s=>{if(window.__dataReady===false)return;siteC={};s.docs.forEach(d=>{if(d.id==='cfg')siteC=d.data()});try{localStorage.setItem('ea_site',JSON.stringify(siteC))}catch(e){}});sub('photos',s=>{photos=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(y.at||0)-(x.at||0))});sub('catalog',s=>{cat=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(x.order||0)-(y.order||0))});sub('exams',s=>{exams={};s.docs.forEach(d=>exams[d.id]=d.data())});sub('examres',s=>{exres={};s.docs.forEach(d=>exres[d.id]=d.data())});sub('evals',s=>{evs={};s.docs.forEach(d=>evs[d.id]={...d.data(),id:d.id})});sub('people',s=>{const A=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(x.order||0)-(y.order||0));people=A.filter(p=>!p.removed);trash=A.filter(p=>p.removed)});sub('library',s=>{lib=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(y.at||0)-(x.at||0))})}catch(x){render()}})();
+if(TP)setTimeout(loadTeacher,250);sub('courses',s=>{svDatasetReady.courses=true;courses={};s.docs.forEach(d=>courses[d.id]=d.data())});sub('attendance',s=>{svDatasetReady.attendance=true;att={};s.docs.forEach(d=>att[d.id]=d.data());marks=null});sub('surveys',s=>{svDatasetReady.surveys=true;sv=s.docs.map(d=>({...d.data(),id:d.id}))});
+sub('teacherTasks',s=>{teacherTasks={};s.docs.forEach(d=>teacherTasks[d.id]=d.data())});
+sub('requests',s=>{reqs={};s.docs.forEach(d=>reqs[d.id]=d.data())});sub('ievals',s=>{ievs={};s.docs.forEach(d=>ievs[d.id]=d.data())});sub('site',s=>{if(window.__dataReady===false)return;siteC={};s.docs.forEach(d=>{if(d.id==='cfg')siteC=d.data()});try{localStorage.setItem('ea_site',JSON.stringify(siteC))}catch(e){}});sub('photos',s=>{photos=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(y.at||0)-(x.at||0))});sub('catalog',s=>{svDatasetReady.catalog=true;cat=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(x.order||0)-(y.order||0))});sub('exams',s=>{exams={};s.docs.forEach(d=>exams[d.id]=d.data())});sub('examres',s=>{exres={};s.docs.forEach(d=>exres[d.id]=d.data())});sub('evals',s=>{evs={};s.docs.forEach(d=>evs[d.id]={...d.data(),id:d.id})});sub('people',s=>{svDatasetReady.people=true;const A=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(x.order||0)-(y.order||0));people=A.filter(p=>!p.removed);trash=A.filter(p=>p.removed)});sub('library',s=>{lib=s.docs.map(d=>({...d.data(),id:d.id})).sort((x,y)=>(y.at||0)-(x.at||0))})}catch(x){render()}})();
 </script><script>
 (function(){var mob=function(){return matchMedia('(max-width:700px)').matches},last=0,toast=null;
  function tst(m){if(!toast){toast=document.createElement('div');toast.style.cssText='position:fixed;bottom:calc(76px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#12263F;color:#fff;padding:9px 16px;border-radius:20px;font-size:13px;z-index:90;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap';document.body.appendChild(toast)}toast.textContent=m;toast.style.opacity=1;clearTimeout(toast._t);toast._t=setTimeout(function(){toast.style.opacity=0},1800)}
