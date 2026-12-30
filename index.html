@@ -5120,7 +5120,7 @@ const tabsS=()=>admin?`<div style="display:flex;gap:10px;margin-bottom:14px"><bu
 const execT=c=>c.org==='out'?('خارج شرکت ایستانوآوران'+(c.place?' - '+c.place:'')):c.org==='in'?'داخل شرکت ایستانوآوران':'';
 const yr=d=>{const m=String(d||'').replace(/[۰-۹]/g,x=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(x)).match(/\d{4}/);return m?m[0]:''};
 const hrsT=h=>{const x=String(h||'').trim();return x?(/^[\d.۰-۹]+$/.test(x)?x+' ساعت':x):''};
-const tabsC=()=>{const edit=admin||location.protocol==='file:',items=[['latest','آخرین دوره‌ها','courses'],['report','گزارش آماری','att'],['list','فهرست دوره‌ها','catalog'],...(edit?[['add','ثبت دوره جدید','plus']]:[])];return '<nav class="courseNav30 '+(edit?'':'viewer')+'" aria-label="بخش‌های دوره‌های آموزشی">'+items.map(([id,label,icon])=>`<button type="button" data-a="ctab" data-v="${id}" aria-pressed="${(ctab||'latest')===id}">${id==='add'?'＋':ICO(icon,18)} ${label}</button>`).join('')+'</nav>'}
+const tabsC=()=>{const edit=admin||location.protocol==='file:',items=[['latest','آخرین دوره‌ها','courses'],['list','فهرست دوره‌ها','catalog'],...(edit?[['add','ثبت دوره جدید','plus']]:[]),['report','گزارش آماری','att']];return '<nav class="courseNav30 '+(edit?'':'viewer')+'" aria-label="بخش‌های دوره‌های آموزشی">'+items.map(([id,label,icon])=>`<button type="button" data-a="ctab" data-v="${id}" aria-pressed="${(ctab||'latest')===id}">${id==='add'?'＋':ICO(icon,18)} ${label}</button>`).join('')+'</nav>'}
 
 /* ===== جستجوی نفرات + نقشه قوت و ضعف واحدها ===== */
 const uShort=n=>{const x=String(n||'').replace(/^واحد\s*/,'').trim();return x.length>19?x.slice(0,18)+'…':x};
